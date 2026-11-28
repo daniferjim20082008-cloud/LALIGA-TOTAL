@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T10:20:18.939989Z",
+  "updated": "2026-11-28T18:20:31.497342Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -1327,7 +1327,7 @@
         {
           "name": "Faltas",
           "home": "12",
-          "away": "146"
+          "away": "154"
         },
         {
           "name": "Tarjetas amarillas",
@@ -1337,7 +1337,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8",
       "source": "LALIGA oficial",
-      "updated": "2026-11-27T10:28:22.658094Z"
+      "updated": "2026-11-28T18:20:20.253061Z"
     },
     "8:RMA:VIL": {
       "round": 8,
@@ -1584,7 +1584,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-madrid-7",
       "source": "LALIGA oficial",
-      "updated": "2026-11-27T10:28:18.922035Z"
+      "updated": "2026-11-28T18:20:14.965841Z"
     },
     "7:DEP:BET": {
       "round": 7,
@@ -9346,7 +9346,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-madrid-10",
       "source": "LALIGA oficial",
-      "updated": "2026-11-27T10:28:29.363861Z"
+      "updated": "2026-11-28T18:20:31.497308Z"
     },
     "10:CEL:BET": {
       "round": 10,
@@ -12942,7 +12942,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-villarreal-cf-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T10:19:56.403615Z"
+      "updated": "2026-11-28T18:19:30.265358Z"
     },
     "14:DEP:BAR": {
       "round": 14,
@@ -12967,32 +12967,47 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-fc-barcelona-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T10:19:58.202847Z"
+      "updated": "2026-11-28T18:19:36.110905Z"
     },
     "14:ELC:ATM": {
       "round": 14,
       "home": "ELC",
       "away": "ATM",
-      "status": "notstarted",
+      "status": "unknown",
       "homeScore": null,
       "awayScore": null,
       "scorers": [],
-      "incidents": [],
-      "statistics": [
+      "incidents": [
         {
-          "name": "Faltas",
-          "home": "10",
-          "away": "165"
+          "minute": "43'",
+          "type": "yellow",
+          "text": "Marc Pubill (Atlético de Madrid) ha visto tarjeta amarilla por juego peligroso."
         },
         {
-          "name": "Tarjetas amarillas",
-          "home": "4",
-          "away": "1º"
+          "minute": "41'",
+          "type": "goal",
+          "text": "¡Gooooool! Elche 1, Atlético de Madrid 3. Julián Alvarez (Atlético de Madrid) remate con la izquierda desde el centro del área por el lado derecho de la portería. Asistencia de Álex Baena."
+        },
+        {
+          "minute": "26'",
+          "type": "goal",
+          "text": "¡Gooooool! Elche 1, Atlético de Madrid 2. Martim Neto (Elche) remate con la derecha escorado desde la izquierda por el lado derecho de la portería."
+        },
+        {
+          "minute": "7'",
+          "type": "goal",
+          "text": "¡Gooooool! Elche 0, Atlético de Madrid 2. Lee Kang-In (Atlético de Madrid) remate con la izquierda desde el lado izquierdo del interior del área por el lado derecho de la portería."
+        },
+        {
+          "minute": "5'",
+          "type": "goal",
+          "text": "¡Gooooool! Elche 0, Atlético de Madrid 1. Alejandro Grimaldo (Atlético de Madrid) convirtió el penalti remate con la izquierda por el lado derecho de la portería."
         }
       ],
+      "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-elche-cf-atletico-de-madrid-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T10:20:01.003979Z"
+      "updated": "2026-11-28T18:19:39.762155Z"
     },
     "14:ESP:GET": {
       "round": 14,
@@ -13124,26 +13139,117 @@
       "round": 14,
       "home": "MGA",
       "away": "ATH",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 4,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Diego Murillo (Málaga CF) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Nico Williams (Athletic Club) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "82'",
+          "type": "goal",
+          "text": "¡Gooooool! Málaga CF 3, Athletic Club 4. Adrián Niño (Málaga CF) remate con la derecha desde el centro del área al centro de la portería."
+        },
+        {
+          "minute": "78'",
+          "type": "yellow",
+          "text": "Robert Navarro (Athletic Club) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "49'",
+          "type": "goal",
+          "text": "¡Gooooool! Málaga CF 2, Athletic Club 4. Adrián Niño (Málaga CF) remate con la derecha desde el centro del área por el centro de la portería."
+        },
+        {
+          "minute": "44'",
+          "type": "goal",
+          "text": "¡Gooooool! Málaga CF 1, Athletic Club 4. Hugo Rincón (Athletic Club) remate con la izquierda desde el centro del área al centro de la portería."
+        },
+        {
+          "minute": "38'",
+          "type": "goal",
+          "text": "¡Gooooool! Málaga CF 1, Athletic Club 3. Nico Williams (Athletic Club) remate con la derecha desde el centro del área por el centro de la portería. Asistencia de Iñaki Williams."
+        },
+        {
+          "minute": "36'",
+          "type": "goal",
+          "text": "¡Gooooool! Málaga CF 1, Athletic Club 2. Jens Cajuste (Málaga CF) remate con la derecha desde el lado derecho del interior del área por bajo, junto al palo izquierdo. Asistencia de David Larrubia."
+        },
+        {
+          "minute": "34'",
+          "type": "goal",
+          "text": "¡Gooooool! Málaga CF 0, Athletic Club 2. Alex Berenguer (Athletic Club) remate con la izquierda desde muy cerca por bajo, junto al palo izquierdo."
+        },
+        {
+          "minute": "27'",
+          "type": "goal",
+          "text": "¡Gooooool! Málaga CF 0, Athletic Club 1. Oihan Sancet (Athletic Club) remate con la derecha desde el centro del área al centro de la portería. Asistencia de Nico Williams."
+        },
+        {
+          "minute": "24'",
+          "type": "yellow",
+          "text": "Iñigo Ruiz de Galarreta (Athletic Club) ha visto tarjeta amarilla por juego peligroso."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "50.6%",
+          "away": "49.4%"
+        },
+        {
+          "name": "Remates",
+          "home": "18",
+          "away": "15"
+        },
+        {
+          "name": "Efectividad",
+          "home": "21.4%",
+          "away": "28.6%"
+        },
+        {
           "name": "Faltas",
-          "home": "12",
-          "away": "144"
+          "home": "13",
+          "away": "6"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "4",
-          "away": "1º"
+          "home": "1",
+          "away": "3"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "7",
+          "away": "3"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "9",
+          "away": "5"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-malaga-cf-athletic-club-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T10:20:07.264732Z"
+      "updated": "2026-11-28T18:19:54.014398Z"
     },
     "14:RMA:ALA": {
       "round": 14,
@@ -13168,7 +13274,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-deportivo-alaves-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T10:20:09.644059Z"
+      "updated": "2026-11-28T18:19:54.811647Z"
     },
     "14:RSO:SEV": {
       "round": 14,
@@ -13193,7 +13299,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-sevilla-fc-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T10:20:14.611969Z"
+      "updated": "2026-11-28T18:19:58.336914Z"
     },
     "14:VAL:OSA": {
       "round": 14,
@@ -13221,10 +13327,14 @@
       "updated": "2026-11-28T10:20:18.939958Z"
     }
   },
-  "warnings": [],
+  "warnings": [
+    "14:BET:RAY: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-betis-rayo-vallecano-14: The read operation timed out",
+    "14:ESP:GET: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-getafe-cf-14: The read operation timed out",
+    "14:VAL:OSA: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-valencia-cf-ca-osasuna-14: The read operation timed out"
+  ],
   "meta": {
     "roundLimit": 14,
-    "checkedThisRun": 9,
+    "checkedThisRun": 12,
     "updatedThisRun": 9,
     "maxPerRun": 18
   }
