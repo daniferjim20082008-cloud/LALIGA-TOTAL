@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:20:31.497342Z",
+  "updated": "2026-11-28T23:50:40.583043Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -12898,26 +12898,97 @@
       "round": 14,
       "home": "BET",
       "away": "RAY",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 1,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "86'",
+          "type": "yellow",
+          "text": "Nelson Deossa (Real Betis) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "78'",
+          "type": "yellow",
+          "text": "Abde Ezzalzouli (Real Betis) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "75'",
+          "type": "yellow",
+          "text": "Unai López (Rayo Vallecano) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "72'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Betis 0, Rayo Vallecano 1. Jorge de Frutos (Rayo Vallecano) remate con la derecha desde el centro del área por bajo, junto al palo izquierdo. Asistencia de Isi Palazón."
+        },
+        {
+          "minute": "66'",
+          "type": "yellow",
+          "text": "Isco (Real Betis) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "45'",
+          "type": "yellow",
+          "text": "Junior Firpo (Real Betis) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "19'",
+          "type": "yellow",
+          "text": "Sergio Camello (Rayo Vallecano) ha visto tarjeta amarilla por juego peligroso."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "54.6%",
+          "away": "45.4%"
+        },
+        {
+          "name": "Remates",
+          "home": "14",
+          "away": "13"
+        },
+        {
+          "name": "Efectividad",
+          "home": "0.0%",
+          "away": "8.3%"
+        },
+        {
           "name": "Faltas",
-          "home": "22",
-          "away": "158"
+          "home": "10",
+          "away": "14"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "5",
-          "away": "1º"
+          "home": "4",
+          "away": "2"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "2",
+          "away": "2"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "9",
+          "away": "2"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-betis-rayo-vallecano-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T10:19:54.076395Z"
+      "updated": "2026-11-28T23:50:23.402634Z"
     },
     "14:CEL:VIL": {
       "round": 14,
@@ -12942,7 +13013,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-villarreal-cf-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T18:19:30.265358Z"
+      "updated": "2026-11-28T23:50:24.902576Z"
     },
     "14:DEP:BAR": {
       "round": 14,
@@ -12967,17 +13038,47 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-fc-barcelona-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T18:19:36.110905Z"
+      "updated": "2026-11-28T23:50:28.412262Z"
     },
     "14:ELC:ATM": {
       "round": 14,
       "home": "ELC",
       "away": "ATM",
-      "status": "unknown",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 3,
       "scorers": [],
       "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Ezequiel Ponce (Elche) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Marcos Llorente (Atlético de Madrid) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "85'",
+          "type": "yellow",
+          "text": "Alejandro Grimaldo (Atlético de Madrid) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "67'",
+          "type": "yellow",
+          "text": "Roy Revivo (Elche) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "54'",
+          "type": "yellow",
+          "text": "Buba Sangaré (Elche) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "48'",
+          "type": "goal",
+          "text": "¡Gooooool! Elche 2, Atlético de Madrid 3. Buba Sangaré (Elche) remate con la derecha desde fuera del área por el lado derecho de la portería."
+        },
         {
           "minute": "43'",
           "type": "yellow",
@@ -12991,7 +13092,7 @@
         {
           "minute": "26'",
           "type": "goal",
-          "text": "¡Gooooool! Elche 1, Atlético de Madrid 2. Martim Neto (Elche) remate con la derecha escorado desde la izquierda por el lado derecho de la portería."
+          "text": "¡Gooooool! Elche 1, Atlético de Madrid 2. Martim Neto (Elche) remate con la derecha desde el lado izquierdo del interior del área por el lado derecho de la portería."
         },
         {
           "minute": "7'",
@@ -13004,10 +13105,56 @@
           "text": "¡Gooooool! Elche 0, Atlético de Madrid 1. Alejandro Grimaldo (Atlético de Madrid) convirtió el penalti remate con la izquierda por el lado derecho de la portería."
         }
       ],
-      "statistics": [],
+      "statistics": [
+        {
+          "name": "Posesión",
+          "home": "52.2%",
+          "away": "47.8%"
+        },
+        {
+          "name": "Remates",
+          "home": "10",
+          "away": "14"
+        },
+        {
+          "name": "Efectividad",
+          "home": "22.2%",
+          "away": "33.3%"
+        },
+        {
+          "name": "Faltas",
+          "home": "16",
+          "away": "13"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "3",
+          "away": "3"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "0",
+          "away": "3"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "5",
+          "away": "1"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "1 (1)"
+        }
+      ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-elche-cf-atletico-de-madrid-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T18:19:39.762155Z"
+      "updated": "2026-11-28T23:50:33.350534Z"
     },
     "14:ESP:GET": {
       "round": 14,
@@ -13032,7 +13179,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-getafe-cf-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T10:20:05.514794Z"
+      "updated": "2026-11-28T23:50:34.598734Z"
     },
     "14:LEV:RAC": {
       "round": 14,
@@ -13255,26 +13402,112 @@
       "round": 14,
       "home": "RMA",
       "away": "ALA",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 2,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Bernardo Silva (Real Madrid) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "88'",
+          "type": "yellow",
+          "text": "Jude Bellingham (Real Madrid) segunda tarjeta amarilla."
+        },
+        {
+          "minute": "78'",
+          "type": "yellow",
+          "text": "Jonny Otto (Deportivo Alavés) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "75'",
+          "type": "yellow",
+          "text": "Selu Diallo (Deportivo Alavés) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "74'",
+          "type": "yellow",
+          "text": "Jude Bellingham (Real Madrid) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "74'",
+          "type": "yellow",
+          "text": "Ibrahima Konaté (Real Madrid) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "74'",
+          "type": "yellow",
+          "text": "Antonio Sivera (Deportivo Alavés) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "69'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Madrid 1, Deportivo Alavés 2. Kylian Mbappé (Real Madrid) remate con la izquierda desde el centro del área por el centro de la portería. Asistencia de Jude Bellingham tras un saque de esquina."
+        },
+        {
+          "minute": "61'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Madrid 0, Deportivo Alavés 2. Ángel Pérez (Deportivo Alavés) remate con la derecha desde muy cerca por bajo, junto al palo izquierdo. Asistencia de Mariano Díaz."
+        },
+        {
+          "minute": "22'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Madrid 0, Deportivo Alavés 1. Toni Martínez (Deportivo Alavés) remate con la izquierda desde el centro del área por bajo, junto al palo izquierdo tras un contraataque."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "74.3%",
+          "away": "25.7%"
+        },
+        {
+          "name": "Remates",
+          "home": "24",
+          "away": "8"
+        },
+        {
+          "name": "Efectividad",
+          "home": "6.3%",
+          "away": "40.0%"
+        },
+        {
           "name": "Faltas",
-          "home": "18",
-          "away": "184"
+          "home": "9",
+          "away": "11"
         },
         {
           "name": "Tarjetas amarillas",
+          "home": "2",
+          "away": "3"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "1",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
           "home": "4",
-          "away": "1º"
+          "away": "1"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "13",
+          "away": "1"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-deportivo-alaves-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T18:19:54.811647Z"
+      "updated": "2026-11-28T23:50:35.861589Z"
     },
     "14:RSO:SEV": {
       "round": 14,
@@ -13299,7 +13532,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-sevilla-fc-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T18:19:58.336914Z"
+      "updated": "2026-11-28T23:50:38.614405Z"
     },
     "14:VAL:OSA": {
       "round": 14,
@@ -13324,18 +13557,14 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-valencia-cf-ca-osasuna-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T10:20:18.939958Z"
+      "updated": "2026-11-28T23:50:40.583016Z"
     }
   },
-  "warnings": [
-    "14:BET:RAY: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-betis-rayo-vallecano-14: The read operation timed out",
-    "14:ESP:GET: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-getafe-cf-14: The read operation timed out",
-    "14:VAL:OSA: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-valencia-cf-ca-osasuna-14: The read operation timed out"
-  ],
+  "warnings": [],
   "meta": {
     "roundLimit": 14,
-    "checkedThisRun": 12,
-    "updatedThisRun": 9,
+    "checkedThisRun": 8,
+    "updatedThisRun": 8,
     "maxPerRun": 18
   }
 }
