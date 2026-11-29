@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:58:47.700925Z",
+  "updated": "2026-11-29T21:37:15.222211Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -1326,18 +1326,18 @@
       "statistics": [
         {
           "name": "Faltas",
-          "home": "12",
+          "home": "15",
           "away": "154"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "4",
+          "home": "5",
           "away": "1º"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T18:20:20.253061Z"
+      "updated": "2026-11-29T21:37:10.926189Z"
     },
     "8:RMA:VIL": {
       "round": 8,
@@ -1584,7 +1584,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-madrid-7",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T18:20:14.965841Z"
+      "updated": "2026-11-29T21:37:07.722468Z"
     },
     "7:DEP:BET": {
       "round": 7,
@@ -9346,7 +9346,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-madrid-10",
       "source": "LALIGA oficial",
-      "updated": "2026-11-28T18:20:31.497308Z"
+      "updated": "2026-11-29T21:37:15.222176Z"
     },
     "10:CEL:BET": {
       "round": 10,
@@ -12994,51 +12994,218 @@
       "round": 14,
       "home": "CEL",
       "away": "VIL",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 2,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Marcos Alonso (Celta de Vigo) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Ayoze Pérez (Villarreal) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "84'",
+          "type": "yellow",
+          "text": "Carlos Maciá (Villarreal) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "76'",
+          "type": "yellow",
+          "text": "Santiago Mouriño (Villarreal) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "71'",
+          "type": "yellow",
+          "text": "Pape Gueye (Villarreal) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "54'",
+          "type": "goal",
+          "text": "¡Gooooool! Celta de Vigo 1, Villarreal 2. Georges Mikautadze (Villarreal) remate con la derecha desde el centro del área al centro de la portería. Asistencia de Santi Comesaña después de un pase en profundidad."
+        },
+        {
+          "minute": "34'",
+          "type": "yellow",
+          "text": "Georges Mikautadze (Villarreal) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "30'",
+          "type": "goal",
+          "text": "¡Gooooool! Celta de Vigo 1, Villarreal 1. Ferran Jutglà (Celta de Vigo) remate con la derecha desde el centro del área por el lado derecho de la portería. Asistencia de Williot Swedberg."
+        },
+        {
+          "minute": "10'",
+          "type": "yellow",
+          "text": "Santi Comesaña (Villarreal) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "3'",
+          "type": "goal",
+          "text": "¡Gooooool! Celta de Vigo 0, Villarreal 1. Georges Mikautadze (Villarreal) convirtió el penalti remate con la derecha por bajo, junto al palo izquierdo."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "59%",
+          "away": "41%"
+        },
+        {
+          "name": "Remates",
+          "home": "11",
+          "away": "5"
+        },
+        {
+          "name": "Efectividad",
+          "home": "14.3%",
+          "away": "50.0%"
+        },
+        {
           "name": "Faltas",
-          "home": "18",
-          "away": "160"
+          "home": "14",
+          "away": "15"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "4",
-          "away": "1º"
+          "home": "1",
+          "away": "6"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "3",
+          "away": "0"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "3",
+          "away": "2"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "1 (1)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-villarreal-cf-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-29T13:58:41.214831Z"
+      "updated": "2026-11-29T21:36:52.521829Z"
     },
     "14:DEP:BAR": {
       "round": 14,
       "home": "DEP",
       "away": "BAR",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 5,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Lamine Yamal (Barcelona) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "90'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo de A Coruña 1, Barcelona 5. Raphinha (Barcelona) remate con la izquierda desde muy cerca por bajo, junto al palo izquierdo. Asistencia de Lamine Yamal."
+        },
+        {
+          "minute": "83'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo de A Coruña 1, Barcelona 4. Raphinha (Barcelona) remate con la derecha desde el centro del área por bajo, junto al palo izquierdo."
+        },
+        {
+          "minute": "50'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo de A Coruña 1, Barcelona 3. Raphinha (Barcelona) remate de cabeza desde el centro del área por bajo, junto al palo izquierdo. Asistencia de Lamine Yamal con un centro al área."
+        },
+        {
+          "minute": "23'",
+          "type": "yellow",
+          "text": "Giacomo Quagliata (Deportivo de A Coruña) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "20'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo de A Coruña 1, Barcelona 2. Dani Olmo (Barcelona) remate de cabeza desde el centro del área por bajo, junto al palo izquierdo. Asistencia de Anthony Gordon con un centro al área."
+        },
+        {
+          "minute": "9'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo de A Coruña 1, Barcelona 1. Pierre-Emerick Aubameyang (Deportivo de A Coruña) remate con la derecha desde el centro del área al centro de la portería."
+        },
+        {
+          "minute": "5'",
+          "type": "yellow",
+          "text": "João Cancelo (Barcelona) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "2'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo de A Coruña 0, Barcelona 1. Lamine Yamal (Barcelona) remate con la izquierda desde el lado derecho del interior del área por bajo, junto al palo izquierdo. Asistencia de Pedri."
+        }
+      ],
       "statistics": [
+        {
+          "name": "Posesión",
+          "home": "26%",
+          "away": "74%"
+        },
+        {
+          "name": "Remates",
+          "home": "7",
+          "away": "23"
+        },
+        {
+          "name": "Efectividad",
+          "home": "14.3%",
+          "away": "26.3%"
+        },
         {
           "name": "Faltas",
           "home": "15",
-          "away": "162"
+          "away": "8"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "3",
-          "away": "1º"
+          "home": "1",
+          "away": "2"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "1",
+          "away": "2"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "4",
+          "away": "8"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-fc-barcelona-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-29T13:58:42.560413Z"
+      "updated": "2026-11-29T21:36:54.679072Z"
     },
     "14:ELC:ATM": {
       "round": 14,
@@ -13179,7 +13346,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-getafe-cf-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-29T13:58:45.137386Z"
+      "updated": "2026-11-29T21:36:58.128301Z"
     },
     "14:LEV:RAC": {
       "round": 14,
@@ -13513,36 +13680,86 @@
       "round": 14,
       "home": "RSO",
       "away": "SEV",
-      "status": "notstarted",
+      "status": "unknown",
       "homeScore": null,
       "awayScore": null,
       "scorers": [],
-      "incidents": [],
-      "statistics": [
+      "incidents": [
         {
-          "name": "Faltas",
-          "home": "20",
-          "away": "123"
+          "minute": "71'",
+          "type": "yellow",
+          "text": "Odysseas Vlachodimos (Sevilla) ha visto tarjeta amarilla."
         },
         {
-          "name": "Tarjetas amarillas",
-          "home": "4",
-          "away": "1º"
+          "minute": "64'",
+          "type": "goal",
+          "text": "GOL ANULADO POR EL VAR: Juan Iglesias (Sevilla) ha marcado pero tras la revisión del VAR el gol no sube al marcador."
+        },
+        {
+          "minute": "49'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Sociedad 1, Sevilla 2. Luka Sucic (Real Sociedad) remate con la izquierda desde el centro del área por el centro de la portería. Asistencia de Mikel Oyarzabal con un pase de cabeza."
+        },
+        {
+          "minute": "46'",
+          "type": "yellow",
+          "text": "Jon Aramburu (Real Sociedad) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "44'",
+          "type": "yellow",
+          "text": "Kike Salas (Sevilla) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "37'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Sociedad 0, Sevilla 2. Rubén Vargas (Sevilla) remate de cabeza desde el centro del área por el lado derecho de la portería. Asistencia de Juan Iglesias con un centro al área."
+        },
+        {
+          "minute": "2'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Sociedad 0, Sevilla 1. Félix Correia (Sevilla) remate con la derecha desde el centro del área al centro de la portería."
         }
       ],
+      "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-sevilla-fc-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-29T13:58:46.333529Z"
+      "updated": "2026-11-29T21:37:00.247665Z"
     },
     "14:VAL:OSA": {
       "round": 14,
       "home": "VAL",
       "away": "OSA",
-      "status": "inprogress",
-      "homeScore": 0,
-      "awayScore": 0,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
       "scorers": [],
       "incidents": [
+        {
+          "minute": "88'",
+          "type": "goal",
+          "text": "GOL ANULADO POR EL VAR: Asier Osambela (Osasuna) ha marcado pero tras la revisión del VAR el gol no sube al marcador."
+        },
+        {
+          "minute": "80'",
+          "type": "yellow",
+          "text": "César Tárrega (Valencia) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "74'",
+          "type": "goal",
+          "text": "¡Gooooool! Valencia 1, Osasuna 1. Hugo Duro (Valencia) remate de cabeza desde el centro del área a la escuadra derecha. Asistencia de David Otorbi con un centro al área."
+        },
+        {
+          "minute": "63'",
+          "type": "goal",
+          "text": "¡Gooooool! Valencia 0, Osasuna 1. Rubén García (Osasuna) remate con la izquierda desde el centro del área a la escuadra izquierda. Asistencia de Raúl Moro."
+        },
+        {
+          "minute": "59'",
+          "type": "yellow",
+          "text": "Aimar Oroz (Osasuna) ha visto tarjeta amarilla por juego peligroso."
+        },
         {
           "minute": "42'",
           "type": "yellow",
@@ -13559,17 +13776,63 @@
           "text": "Guido Rodríguez (Valencia) ha visto tarjeta amarilla por juego peligroso."
         }
       ],
-      "statistics": [],
+      "statistics": [
+        {
+          "name": "Posesión",
+          "home": "54.6%",
+          "away": "45.4%"
+        },
+        {
+          "name": "Remates",
+          "home": "13",
+          "away": "13"
+        },
+        {
+          "name": "Efectividad",
+          "home": "10.0%",
+          "away": "14.3%"
+        },
+        {
+          "name": "Faltas",
+          "home": "11",
+          "away": "16"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "3",
+          "away": "2"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "4",
+          "away": "2"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "6",
+          "away": "5"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
+        }
+      ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-valencia-cf-ca-osasuna-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-29T13:58:47.700896Z"
+      "updated": "2026-11-29T21:37:03.878817Z"
     }
   },
   "warnings": [],
   "meta": {
     "roundLimit": 14,
-    "checkedThisRun": 5,
-    "updatedThisRun": 5,
+    "checkedThisRun": 8,
+    "updatedThisRun": 8,
     "maxPerRun": 18
   }
 }
