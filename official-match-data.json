@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T04:58:13.825361Z",
+  "updated": "2026-11-29T13:58:47.700925Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -13013,7 +13013,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-villarreal-cf-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-29T04:58:04.827289Z"
+      "updated": "2026-11-29T13:58:41.214831Z"
     },
     "14:DEP:BAR": {
       "round": 14,
@@ -13038,7 +13038,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-fc-barcelona-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-29T04:58:07.494958Z"
+      "updated": "2026-11-29T13:58:42.560413Z"
     },
     "14:ELC:ATM": {
       "round": 14,
@@ -13179,7 +13179,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-getafe-cf-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-29T04:58:09.451966Z"
+      "updated": "2026-11-29T13:58:45.137386Z"
     },
     "14:LEV:RAC": {
       "round": 14,
@@ -13532,32 +13532,37 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-sevilla-fc-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-29T04:58:11.401791Z"
+      "updated": "2026-11-29T13:58:46.333529Z"
     },
     "14:VAL:OSA": {
       "round": 14,
       "home": "VAL",
       "away": "OSA",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "inprogress",
+      "homeScore": 0,
+      "awayScore": 0,
       "scorers": [],
-      "incidents": [],
-      "statistics": [
+      "incidents": [
         {
-          "name": "Faltas",
-          "home": "23",
-          "away": "135"
+          "minute": "42'",
+          "type": "yellow",
+          "text": "Luis Rioja (Valencia) ha visto tarjeta amarilla."
         },
         {
-          "name": "Tarjetas amarillas",
-          "home": "4",
-          "away": "1º"
+          "minute": "28'",
+          "type": "yellow",
+          "text": "Moi Gómez (Osasuna) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "12'",
+          "type": "yellow",
+          "text": "Guido Rodríguez (Valencia) ha visto tarjeta amarilla por juego peligroso."
         }
       ],
+      "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-valencia-cf-ca-osasuna-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-29T04:58:13.825330Z"
+      "updated": "2026-11-29T13:58:47.700896Z"
     }
   },
   "warnings": [],
