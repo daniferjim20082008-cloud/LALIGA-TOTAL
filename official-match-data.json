@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T21:37:15.222211Z",
+  "updated": "2026-11-30T02:56:58.192056Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -13346,7 +13346,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-getafe-cf-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-29T21:36:58.128301Z"
+      "updated": "2026-11-30T02:56:55.714128Z"
     },
     "14:LEV:RAC": {
       "round": 14,
@@ -13680,11 +13680,36 @@
       "round": 14,
       "home": "RSO",
       "away": "SEV",
-      "status": "unknown",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 4,
       "scorers": [],
       "incidents": [
+        {
+          "minute": "90'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Sociedad 2, Sevilla 4. Isaac Romero (Sevilla) remate con la izquierda desde el lado izquierdo del interior del área a la escuadra derecha. Asistencia de Peque Fernández tras un contraataque."
+        },
+        {
+          "minute": "90'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Sociedad 2, Sevilla 3. Dani Díaz (Real Sociedad) remate con la derecha a quemarropa desde el lado derecho al centro de la portería. Asistencia de Mikel Oyarzabal con un centro al área."
+        },
+        {
+          "minute": "86'",
+          "type": "yellow",
+          "text": "Andrés Castrín (Sevilla) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "85'",
+          "type": "yellow",
+          "text": "Youssouf Fofana (Sevilla) ha visto tarjeta amarilla por excederse con la celebración."
+        },
+        {
+          "minute": "84'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Sociedad 1, Sevilla 3. Youssouf Fofana (Sevilla) remate con la derecha desde el centro del área al centro de la portería. Asistencia de Lucien Agoumé."
+        },
         {
           "minute": "71'",
           "type": "yellow",
@@ -13721,10 +13746,56 @@
           "text": "¡Gooooool! Real Sociedad 0, Sevilla 1. Félix Correia (Sevilla) remate con la derecha desde el centro del área al centro de la portería."
         }
       ],
-      "statistics": [],
+      "statistics": [
+        {
+          "name": "Posesión",
+          "home": "69.3%",
+          "away": "30.7%"
+        },
+        {
+          "name": "Remates",
+          "home": "20",
+          "away": "9"
+        },
+        {
+          "name": "Efectividad",
+          "home": "12.5%",
+          "away": "50.0%"
+        },
+        {
+          "name": "Faltas",
+          "home": "7",
+          "away": "14"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "1",
+          "away": "4"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "0",
+          "away": "3"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "2",
+          "away": "3"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
+        }
+      ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-sevilla-fc-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-29T21:37:00.247665Z"
+      "updated": "2026-11-30T02:56:58.192023Z"
     },
     "14:VAL:OSA": {
       "round": 14,
@@ -13831,8 +13902,8 @@
   "warnings": [],
   "meta": {
     "roundLimit": 14,
-    "checkedThisRun": 8,
-    "updatedThisRun": 8,
+    "checkedThisRun": 2,
+    "updatedThisRun": 2,
     "maxPerRun": 18
   }
 }
