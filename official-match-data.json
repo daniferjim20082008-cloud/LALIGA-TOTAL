@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T12:56:27.245007Z",
+  "updated": "2026-12-01T03:30:56.199713Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -1337,7 +1337,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8",
       "source": "LALIGA oficial",
-      "updated": "2026-11-29T21:37:10.926189Z"
+      "updated": "2026-12-01T03:30:50.702245Z"
     },
     "8:RMA:VIL": {
       "round": 8,
@@ -1584,7 +1584,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-madrid-7",
       "source": "LALIGA oficial",
-      "updated": "2026-11-29T21:37:07.722468Z"
+      "updated": "2026-12-01T03:30:46.974517Z"
     },
     "7:DEP:BET": {
       "round": 7,
@@ -9346,7 +9346,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-madrid-10",
       "source": "LALIGA oficial",
-      "updated": "2026-11-29T21:37:15.222176Z"
+      "updated": "2026-12-01T03:30:56.199668Z"
     },
     "10:CEL:BET": {
       "round": 10,
@@ -13327,26 +13327,87 @@
       "round": 14,
       "home": "ESP",
       "away": "GET",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 0,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "83'",
+          "type": "yellow",
+          "text": "Leandro Cabrera (Espanyol) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "77'",
+          "type": "yellow",
+          "text": "Orel Mangala (Getafe) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "55'",
+          "type": "yellow",
+          "text": "Andrés García (Getafe) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "43'",
+          "type": "yellow",
+          "text": "Martín Satriano (Getafe) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "11'",
+          "type": "yellow",
+          "text": "Alejandro Santiago (Espanyol) ha visto tarjeta amarilla por juego peligroso."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "70.1%",
+          "away": "29.9%"
+        },
+        {
+          "name": "Remates",
+          "home": "12",
+          "away": "11"
+        },
+        {
+          "name": "Efectividad",
+          "home": "0.0%",
+          "away": "0.0%"
+        },
+        {
           "name": "Faltas",
-          "home": "21",
-          "away": "138"
+          "home": "12",
+          "away": "20"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "5",
-          "away": "1º"
+          "home": "2",
+          "away": "3"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "1",
+          "away": "7"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "4",
+          "away": "3"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-getafe-cf-14",
       "source": "LALIGA oficial",
-      "updated": "2026-11-30T12:56:27.244977Z"
+      "updated": "2026-12-01T03:30:40.364167Z"
     },
     "14:LEV:RAC": {
       "round": 14,
@@ -13902,8 +13963,8 @@
   "warnings": [],
   "meta": {
     "roundLimit": 14,
-    "checkedThisRun": 1,
-    "updatedThisRun": 1,
+    "checkedThisRun": 4,
+    "updatedThisRun": 4,
     "maxPerRun": 18
   }
 }
