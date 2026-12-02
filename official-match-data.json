@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:57:15.946719Z",
+  "updated": "2026-12-02T17:15:39.220643Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -1337,7 +1337,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8",
       "source": "LALIGA oficial",
-      "updated": "2026-12-01T03:30:50.702245Z"
+      "updated": "2026-12-02T17:15:33.485275Z"
     },
     "8:RMA:VIL": {
       "round": 8,
@@ -1584,7 +1584,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-madrid-7",
       "source": "LALIGA oficial",
-      "updated": "2026-12-01T03:30:46.974517Z"
+      "updated": "2026-12-02T17:15:29.571908Z"
     },
     "7:DEP:BET": {
       "round": 7,
@@ -9346,7 +9346,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-madrid-10",
       "source": "LALIGA oficial",
-      "updated": "2026-12-01T03:30:56.199668Z"
+      "updated": "2026-12-02T17:15:39.220602Z"
     },
     "10:CEL:BET": {
       "round": 10,
@@ -13963,8 +13963,8 @@
   "warnings": [],
   "meta": {
     "roundLimit": 14,
-    "checkedThisRun": 0,
-    "updatedThisRun": 0,
+    "checkedThisRun": 3,
+    "updatedThisRun": 3,
     "maxPerRun": 18
   }
 }
