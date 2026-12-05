@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:36:41.267895Z",
+  "updated": "2026-12-05T01:23:15.078073Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -1337,7 +1337,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8",
       "source": "LALIGA oficial",
-      "updated": "2026-12-03T18:58:35.346138Z"
+      "updated": "2026-12-05T01:23:09.660129Z"
     },
     "8:RMA:VIL": {
       "round": 8,
@@ -1584,7 +1584,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-madrid-7",
       "source": "LALIGA oficial",
-      "updated": "2026-12-03T18:58:33.700803Z"
+      "updated": "2026-12-05T01:23:07.038587Z"
     },
     "7:DEP:BET": {
       "round": 7,
@@ -9346,7 +9346,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-madrid-10",
       "source": "LALIGA oficial",
-      "updated": "2026-12-03T18:58:41.321348Z"
+      "updated": "2026-12-05T01:23:15.078029Z"
     },
     "10:CEL:BET": {
       "round": 10,
@@ -13963,26 +13963,127 @@
       "round": 15,
       "home": "ALA",
       "away": "ESP",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 2,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Mariano Díaz (Deportivo Alavés) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "90'",
+          "type": "goal",
+          "text": "GOL ANULADO POR EL VAR: Toni Martínez (Deportivo Alavés) ha marcado pero tras la revisión del VAR el gol no sube al marcador."
+        },
+        {
+          "minute": "90'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo Alavés 2, Espanyol 2. Toni Martínez (Deportivo Alavés) convirtió el penalti remate con la derecha por el lado derecho de la portería."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Edu Expósito (Espanyol) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Miguel Rodríguez (Deportivo Alavés) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "90'",
+          "type": "red",
+          "text": "Omar El Hilali (Espanyol) ha visto tarjeta roja."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Quilindschy Hartman (Espanyol) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "81'",
+          "type": "yellow",
+          "text": "Ander Guevara (Deportivo Alavés) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "76'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo Alavés 1, Espanyol 2. Roberto Fernández (Espanyol) remate con la izquierda desde muy cerca por bajo, junto al palo izquierdo. Asistencia de Javi Hernández con un centro al área."
+        },
+        {
+          "minute": "69'",
+          "type": "yellow",
+          "text": "Ángel Pérez (Deportivo Alavés) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "45'",
+          "type": "goal",
+          "text": "GOL ANULADO POR EL VAR: Roberto Fernández (Espanyol) ha marcado pero tras la revisión del VAR el gol no sube al marcador."
+        },
+        {
+          "minute": "43'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo Alavés 1, Espanyol 1. Clemens Riedel (Espanyol) remate de cabeza desde muy cerca por el lado derecho de la portería. Asistencia de Pere Milla con un pase de cabeza tras un saque de esquina."
+        },
+        {
+          "minute": "11'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo Alavés 1, Espanyol 0. Lucas Boyé (Deportivo Alavés) convirtió el penalti remate con la derecha al centro de la portería."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "44.1%",
+          "away": "55.9%"
+        },
+        {
+          "name": "Remates",
+          "home": "19",
+          "away": "15"
+        },
+        {
+          "name": "Efectividad",
+          "home": "18.2%",
+          "away": "25.0%"
+        },
+        {
           "name": "Faltas",
-          "home": "14",
-          "away": "177"
+          "home": "15",
+          "away": "12"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "5",
-          "away": "1º"
+          "home": "4",
+          "away": "2"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "1"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "4",
+          "away": "0"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "9",
+          "away": "7"
+        },
+        {
+          "name": "Penaltis",
+          "home": "2 (2)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-rcd-espanyol-de-barcelona-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-04T18:36:14.110104Z"
+      "updated": "2026-12-05T01:22:38.667464Z"
     },
     "15:ATH:RMA": {
       "round": 15,
@@ -14007,7 +14108,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-madrid-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-04T18:36:17.805329Z"
+      "updated": "2026-12-05T01:22:40.683317Z"
     },
     "15:ATM:BET": {
       "round": 15,
@@ -14032,7 +14133,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-betis-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-04T18:36:21.961745Z"
+      "updated": "2026-12-05T01:22:43.517531Z"
     },
     "15:BAR:CEL": {
       "round": 15,
@@ -14057,7 +14158,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-rc-celta-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-04T18:36:24.497427Z"
+      "updated": "2026-12-05T01:22:45.546353Z"
     },
     "15:GET:VAL": {
       "round": 15,
@@ -14082,7 +14183,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-getafe-cf-valencia-cf-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-04T18:36:26.788500Z"
+      "updated": "2026-12-05T01:22:47.997569Z"
     },
     "15:OSA:ELC": {
       "round": 15,
@@ -14107,7 +14208,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-ca-osasuna-elche-cf-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-04T18:36:29.947105Z"
+      "updated": "2026-12-05T01:22:50.430368Z"
     },
     "15:RAC:DEP": {
       "round": 15,
@@ -14132,7 +14233,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-r-racing-club-rc-deportivo-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-04T18:36:32.619157Z"
+      "updated": "2026-12-05T01:22:53.057366Z"
     },
     "15:RAY:LEV": {
       "round": 15,
@@ -14157,7 +14258,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-levante-ud-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-04T18:36:35.509295Z"
+      "updated": "2026-12-05T01:22:55.244376Z"
     },
     "15:SEV:MGA": {
       "round": 15,
@@ -14182,7 +14283,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-malaga-cf-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-04T18:36:38.375617Z"
+      "updated": "2026-12-05T01:22:58.951021Z"
     },
     "15:VIL:RSO": {
       "round": 15,
@@ -14207,14 +14308,14 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-real-sociedad-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-04T18:36:41.267866Z"
+      "updated": "2026-12-05T01:23:00.473962Z"
     }
   },
   "warnings": [],
   "meta": {
     "roundLimit": 15,
-    "checkedThisRun": 10,
-    "updatedThisRun": 10,
+    "checkedThisRun": 13,
+    "updatedThisRun": 13,
     "maxPerRun": 18
   }
 }
