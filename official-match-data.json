@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:47:15.068078Z",
+  "updated": "2026-12-06T23:01:48.838310Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -14089,11 +14089,26 @@
       "round": 15,
       "home": "ATH",
       "away": "RMA",
-      "status": "unknown",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
       "scorers": [],
       "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Aitor Paredes (Athletic Club) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Denzel Dumfries (Real Madrid) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "74'",
+          "type": "yellow",
+          "text": "Hugo Rincón (Athletic Club) ha visto tarjeta amarilla por juego peligroso."
+        },
         {
           "minute": "57'",
           "type": "yellow",
@@ -14140,35 +14155,182 @@
           "text": "Eduardo Camavinga (Real Madrid) ha visto tarjeta amarilla por juego peligroso."
         }
       ],
-      "statistics": [],
+      "statistics": [
+        {
+          "name": "Posesión",
+          "home": "59.3%",
+          "away": "40.7%"
+        },
+        {
+          "name": "Remates",
+          "home": "18",
+          "away": "9"
+        },
+        {
+          "name": "Efectividad",
+          "home": "7.7%",
+          "away": "16.7%"
+        },
+        {
+          "name": "Faltas",
+          "home": "27",
+          "away": "8"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "6",
+          "away": "2"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "1"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "1",
+          "away": "3"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "8",
+          "away": "4"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
+        }
+      ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-madrid-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-06T16:47:05.618567Z"
+      "updated": "2026-12-06T23:01:37.319620Z"
     },
     "15:ATM:BET": {
       "round": 15,
       "home": "ATM",
       "away": "BET",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 5,
+      "awayScore": 6,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "goal",
+          "text": "¡Gooooool! Atlético de Madrid 5, Real Betis 6. Abde Ezzalzouli (Real Betis) remate con la derecha desde fuera del área por el lado derecho de la portería. Asistencia de Antony tras un contraataque."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Dani Ceballos (Real Betis) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "86'",
+          "type": "goal",
+          "text": "¡Gooooool! Atlético de Madrid 5, Real Betis 5. Troy Parrott (Real Betis) remate con la derecha desde el centro del área por bajo, junto al palo izquierdo. Asistencia de Dani Ceballos después de un pase en profundidad."
+        },
+        {
+          "minute": "81'",
+          "type": "goal",
+          "text": "¡Gooooool! Atlético de Madrid 5, Real Betis 4. Alejandro Grimaldo (Atlético de Madrid) convirtió el penalti remate con la izquierda al centro de la portería."
+        },
+        {
+          "minute": "78'",
+          "type": "yellow",
+          "text": "Marc Bartra (Real Betis) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "67'",
+          "type": "goal",
+          "text": "¡Gooooool! Atlético de Madrid 4, Real Betis 4. Jonathan David (Atlético de Madrid) remate con la derecha desde muy cerca al centro de la portería. Asistencia de Julián Alvarez."
+        },
+        {
+          "minute": "64'",
+          "type": "goal",
+          "text": "¡Gooooool! Atlético de Madrid 3, Real Betis 4. Álex Baena (Atlético de Madrid) remate con la derecha desde fuera del área por bajo, junto al palo izquierdo. Asistencia de Giuliano Simeone."
+        },
+        {
+          "minute": "55'",
+          "type": "goal",
+          "text": "¡Gooooool! Atlético de Madrid 2, Real Betis 4. Nelson Deossa (Real Betis) remate con la izquierda desde fuera del área por bajo, junto al palo izquierdo. Asistencia de Pablo Fornals."
+        },
+        {
+          "minute": "51'",
+          "type": "goal",
+          "text": "¡Gooooool! Atlético de Madrid 2, Real Betis 3. Cucho Hernández (Real Betis) remate con la izquierda desde el centro del área por el lado derecho de la portería. Asistencia de Pablo Fornals."
+        },
+        {
+          "minute": "46'",
+          "type": "goal",
+          "text": "¡Gooooool! Atlético de Madrid 2, Real Betis 2. Abde Ezzalzouli (Real Betis) remate con la derecha desde el centro del área por el lado derecho de la portería. Asistencia de Nelson Deossa tras un contraataque."
+        },
+        {
+          "minute": "39'",
+          "type": "goal",
+          "text": "¡Gooooool! Atlético de Madrid 2, Real Betis 1. Isco (Real Betis) remate con la derecha desde el centro del área a la escuadra derecha. Asistencia de Héctor Bellerín."
+        },
+        {
+          "minute": "31'",
+          "type": "goal",
+          "text": "¡Gooooool! Atlético de Madrid 2, Real Betis 0. Giuliano Simeone (Atlético de Madrid) remate con la derecha desde el centro del área a la escuadra derecha. Asistencia de Jonathan David con un pase de cabeza."
+        },
+        {
+          "minute": "6'",
+          "type": "goal",
+          "text": "¡Gooooool! Atlético de Madrid 1, Real Betis 0. Marc Pubill (Atlético de Madrid) remate con la derecha a quemarropa desde el lado derecho a la escuadra izquierda. Asistencia de Lee Kang-In con un centro al área tras un saque de esquina."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "60.6%",
+          "away": "39.4%"
+        },
+        {
+          "name": "Remates",
+          "home": "15",
+          "away": "13"
+        },
+        {
+          "name": "Efectividad",
+          "home": "41.7%",
+          "away": "50.0%"
+        },
+        {
           "name": "Faltas",
-          "home": "17",
-          "away": "163"
+          "home": "12",
+          "away": "6"
         },
         {
           "name": "Tarjetas amarillas",
+          "home": "0",
+          "away": "2"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
           "home": "3",
-          "away": "1º"
+          "away": "5"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "8",
+          "away": "3"
+        },
+        {
+          "name": "Penaltis",
+          "home": "1 (1)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-betis-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-06T16:47:07.973236Z"
+      "updated": "2026-12-06T23:01:40.187721Z"
     },
     "15:BAR:CEL": {
       "round": 15,
@@ -14290,26 +14452,102 @@
       "round": 15,
       "home": "GET",
       "away": "VAL",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 3,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Sebastián Boselli (Getafe) segunda tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "78'",
+          "type": "goal",
+          "text": "¡Gooooool! Getafe 0, Valencia 3. Arnaut Danjuma (Valencia) remate con la derecha desde muy cerca por bajo, junto al palo izquierdo. Asistencia de Javi Guerra tras un contraataque."
+        },
+        {
+          "minute": "68'",
+          "type": "goal",
+          "text": "¡Gooooool! Getafe 0, Valencia 2. Arnaut Danjuma (Valencia) remate con la derecha desde el centro del área por el lado derecho de la portería. Asistencia de Javi Guerra."
+        },
+        {
+          "minute": "65'",
+          "type": "goal",
+          "text": "¡Gooooool! Getafe 0, Valencia 1. Pepelu (Valencia) convirtió el penalti remate con la derecha por el centro de la portería."
+        },
+        {
+          "minute": "58'",
+          "type": "yellow",
+          "text": "Sebastián Boselli (Getafe) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "56'",
+          "type": "yellow",
+          "text": "Ramón Terrats (Getafe) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "55'",
+          "type": "yellow",
+          "text": "Pepelu (Valencia) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "54'",
+          "type": "yellow",
+          "text": "Enes Ünal (Getafe) ha visto tarjeta amarilla por juego peligroso."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "59.5%",
+          "away": "40.5%"
+        },
+        {
+          "name": "Remates",
+          "home": "19",
+          "away": "5"
+        },
+        {
+          "name": "Efectividad",
+          "home": "0.0%",
+          "away": "60.0%"
+        },
+        {
           "name": "Faltas",
-          "home": "21",
-          "away": "166"
+          "home": "14",
+          "away": "15"
         },
         {
           "name": "Tarjetas amarillas",
+          "home": "2",
+          "away": "1"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "1",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
           "home": "5",
-          "away": "1º"
+          "away": "4"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "6",
+          "away": "1"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "1 (1)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-getafe-cf-valencia-cf-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-06T16:47:09.565202Z"
+      "updated": "2026-12-06T23:01:45.395992Z"
     },
     "15:OSA:ELC": {
       "round": 15,
@@ -14587,7 +14825,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-malaga-cf-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-06T16:47:15.068040Z"
+      "updated": "2026-12-06T23:01:48.838278Z"
     },
     "15:VIL:RSO": {
       "round": 15,
@@ -14684,8 +14922,8 @@
   "warnings": [],
   "meta": {
     "roundLimit": 15,
-    "checkedThisRun": 5,
-    "updatedThisRun": 5,
+    "checkedThisRun": 4,
+    "updatedThisRun": 4,
     "maxPerRun": 18
   }
 }
