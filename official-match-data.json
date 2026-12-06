@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:18:32.355960Z",
+  "updated": "2026-12-06T00:23:07.393953Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -14108,7 +14108,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-madrid-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-05T18:18:17.957603Z"
+      "updated": "2026-12-06T00:22:49.168536Z"
     },
     "15:ATM:BET": {
       "round": 15,
@@ -14133,32 +14133,123 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-betis-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-05T18:18:20.390011Z"
+      "updated": "2026-12-06T00:22:51.991489Z"
     },
     "15:BAR:CEL": {
       "round": 15,
       "home": "BAR",
       "away": "CEL",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 4,
+      "awayScore": 1,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "89'",
+          "type": "goal",
+          "text": "¡Gooooool! Barcelona 4, Celta de Vigo 1. Williot Swedberg (Celta de Vigo) remate con la derecha desde el lado derecho del interior del área al centro de la portería."
+        },
+        {
+          "minute": "84'",
+          "type": "yellow",
+          "text": "Ilaix Moriba (Celta de Vigo) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "83'",
+          "type": "yellow",
+          "text": "Fermín López (Barcelona) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "81'",
+          "type": "goal",
+          "text": "¡Gooooool! Barcelona 4, Celta de Vigo 0. Raphinha (Barcelona) remate con la derecha desde muy cerca al centro de la portería. Asistencia de Karim Adeyemi."
+        },
+        {
+          "minute": "76'",
+          "type": "yellow",
+          "text": "Javi Rueda (Celta de Vigo) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "68'",
+          "type": "goal",
+          "text": "¡Gooooool! Barcelona 3, Celta de Vigo 0. Raphinha (Barcelona) remate con la izquierda desde el centro del área por el centro de la portería. Asistencia de Fermín López."
+        },
+        {
+          "minute": "67'",
+          "type": "yellow",
+          "text": "Hugo Burcio (Celta de Vigo) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "65'",
+          "type": "yellow",
+          "text": "Javi Galán (Celta de Vigo) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "57'",
+          "type": "goal",
+          "text": "¡Gooooool! Barcelona 2, Celta de Vigo 0. Anthony Gordon (Barcelona) remate con la derecha desde el lado izquierdo del interior del área por el lado derecho de la portería. Asistencia de João Cancelo."
+        },
+        {
+          "minute": "45'",
+          "type": "yellow",
+          "text": "Marcos Alonso (Celta de Vigo) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "42'",
+          "type": "goal",
+          "text": "¡Gooooool! Barcelona 1, Celta de Vigo 0. Gavi (Barcelona) remate con la derecha desde fuera del área por el lado derecho de la portería."
+        }
+      ],
       "statistics": [
+        {
+          "name": "Posesión",
+          "home": "63.9%",
+          "away": "36.1%"
+        },
+        {
+          "name": "Remates",
+          "home": "21",
+          "away": "8"
+        },
+        {
+          "name": "Efectividad",
+          "home": "20.0%",
+          "away": "16.7%"
+        },
         {
           "name": "Faltas",
           "home": "14",
-          "away": "163"
+          "away": "14"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "5",
-          "away": "1º"
+          "home": "1",
+          "away": "5"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "0",
+          "away": "5"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "2",
+          "away": "3"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-rc-celta-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-05T18:18:22.334294Z"
+      "updated": "2026-12-06T00:22:54.854890Z"
     },
     "15:GET:VAL": {
       "round": 15,
@@ -14183,7 +14274,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-getafe-cf-valencia-cf-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-05T18:18:25.149529Z"
+      "updated": "2026-12-06T00:22:56.826489Z"
     },
     "15:OSA:ELC": {
       "round": 15,
@@ -14208,7 +14299,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-ca-osasuna-elche-cf-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-05T18:18:27.468112Z"
+      "updated": "2026-12-06T00:23:01.953174Z"
     },
     "15:RAC:DEP": {
       "round": 15,
@@ -14405,34 +14496,105 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-malaga-cf-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-05T18:18:31.355268Z"
+      "updated": "2026-12-06T00:23:04.128502Z"
     },
     "15:VIL:RSO": {
       "round": 15,
       "home": "VIL",
       "away": "RSO",
-      "status": "unknown",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 1,
       "scorers": [],
       "incidents": [
+        {
+          "minute": "89'",
+          "type": "goal",
+          "text": "¡Gooooool! Villarreal 3, Real Sociedad 1. Ayoze Pérez (Villarreal) remate con la izquierda desde muy cerca por bajo, junto al palo izquierdo. Asistencia de Pape Gueye tras un saque de esquina."
+        },
+        {
+          "minute": "78'",
+          "type": "goal",
+          "text": "¡Gooooool! Villarreal 2, Real Sociedad 1. Luka Sucic (Real Sociedad) remate con la izquierda desde fuera del área por bajo, junto al palo izquierdo. Asistencia de Mikel Oyarzabal."
+        },
+        {
+          "minute": "67'",
+          "type": "goal",
+          "text": "¡Gooooool! Villarreal 2, Real Sociedad 0. Georges Mikautadze (Villarreal) remate con la derecha desde el centro del área por bajo, junto al palo izquierdo. Asistencia de Alberto Moleiro tras un contraataque."
+        },
+        {
+          "minute": "57'",
+          "type": "goal",
+          "text": "¡Gooooool! Villarreal 1, Real Sociedad 0. Carlos Romero (Villarreal) remate con la izquierda desde el centro del área por el lado derecho de la portería."
+        },
+        {
+          "minute": "53'",
+          "type": "yellow",
+          "text": "Igor Zubeldia (Real Sociedad) ha visto tarjeta amarilla por juego peligroso."
+        },
         {
           "minute": "19'",
           "type": "yellow",
           "text": "Logan Costa (Villarreal) ha visto tarjeta amarilla por juego peligroso."
         }
       ],
-      "statistics": [],
+      "statistics": [
+        {
+          "name": "Posesión",
+          "home": "51.1%",
+          "away": "48.9%"
+        },
+        {
+          "name": "Remates",
+          "home": "19",
+          "away": "12"
+        },
+        {
+          "name": "Efectividad",
+          "home": "23.1%",
+          "away": "12.5%"
+        },
+        {
+          "name": "Faltas",
+          "home": "6",
+          "away": "9"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "1",
+          "away": "1"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "1",
+          "away": "0"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "8",
+          "away": "6"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
+        }
+      ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-real-sociedad-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-05T18:18:32.355934Z"
+      "updated": "2026-12-06T00:23:07.393920Z"
     }
   },
   "warnings": [],
   "meta": {
     "roundLimit": 15,
-    "checkedThisRun": 9,
-    "updatedThisRun": 9,
+    "checkedThisRun": 7,
+    "updatedThisRun": 7,
     "maxPerRun": 18
   }
 }
