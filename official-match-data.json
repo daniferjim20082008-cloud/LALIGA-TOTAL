@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T15:26:46.287779Z",
+  "updated": "2026-12-08T04:31:50.705740Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -14806,26 +14806,122 @@
       "round": 15,
       "home": "SEV",
       "away": "MGA",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 6,
+      "awayScore": 1,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Giorgi Kochorashvili (Sevilla) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "85'",
+          "type": "goal",
+          "text": "¡Gooooool! Sevilla 6, Málaga CF 1. Isaac Romero (Sevilla) remate con la derecha desde muy cerca por el lado derecho de la portería. Asistencia de Kike Salas tras botar una falta."
+        },
+        {
+          "minute": "81'",
+          "type": "goal",
+          "text": "¡Gooooool! Sevilla 5, Málaga CF 1. Peque Fernández (Sevilla) remate con la izquierda escorado desde la izquierda por el centro de la portería. Asistencia de Chidera Ejuke."
+        },
+        {
+          "minute": "68'",
+          "type": "goal",
+          "text": "¡Gooooool! Sevilla 4, Málaga CF 1. Rubén Vargas (Sevilla) remate con la izquierda desde el centro del área al centro de la portería. Asistencia de Chidera Ejuke después de un pase en profundidad."
+        },
+        {
+          "minute": "59'",
+          "type": "yellow",
+          "text": "Carlos Puga (Málaga CF) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "55'",
+          "type": "yellow",
+          "text": "Diego Murillo (Málaga CF) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "50'",
+          "type": "goal",
+          "text": "¡Gooooool! Sevilla 3, Málaga CF 1. Youssouf Fofana (Sevilla) remate con la izquierda desde el centro del área al centro de la portería. Asistencia de Félix Correia."
+        },
+        {
+          "minute": "38'",
+          "type": "yellow",
+          "text": "Ángel Recio (Málaga CF) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "30'",
+          "type": "goal",
+          "text": "¡Gooooool! Sevilla 2, Málaga CF 1. Gabriel Suazo (Sevilla) remate con la izquierda desde el centro del área a la escuadra izquierda. Asistencia de Juan Iglesias."
+        },
+        {
+          "minute": "27'",
+          "type": "yellow",
+          "text": "Rubén Vargas (Sevilla) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "13'",
+          "type": "goal",
+          "text": "Gol en propia puerta de Kike Salas, Sevilla. Sevilla 1, Málaga CF 1."
+        },
+        {
+          "minute": "8'",
+          "type": "goal",
+          "text": "¡Gooooool! Sevilla 1, Málaga CF 0. Rubén Vargas (Sevilla) remate con la derecha desde el lado derecho del interior del área por bajo, junto al palo izquierdo. Asistencia de Lucas Stassin."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "50.9%",
+          "away": "49.1%"
+        },
+        {
+          "name": "Remates",
+          "home": "17",
+          "away": "9"
+        },
+        {
+          "name": "Efectividad",
+          "home": "42.9%",
+          "away": "16.7%"
+        },
+        {
           "name": "Faltas",
-          "home": "28",
-          "away": "177"
+          "home": "18",
+          "away": "11"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "4",
-          "away": "1º"
+          "home": "2",
+          "away": "3"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "3",
+          "away": "1"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "5",
+          "away": "4"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-malaga-cf-15",
       "source": "LALIGA oficial",
-      "updated": "2026-12-07T15:26:21.042000Z"
+      "updated": "2026-12-08T04:31:50.705709Z"
     },
     "15:VIL:RSO": {
       "round": 15,
@@ -14922,8 +15018,8 @@
   "warnings": [],
   "meta": {
     "roundLimit": 15,
-    "checkedThisRun": 4,
-    "updatedThisRun": 4,
+    "checkedThisRun": 1,
+    "updatedThisRun": 1,
     "maxPerRun": 18
   }
 }
