@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-08T04:32:12.610962Z",
+  "updated": "2026-12-08T15:56:29.990735Z",
   "source": "LALIGA · guía oficial de operadores",
   "url": "https://www.laliga.com/iframes/external-consumer-broadcast",
   "broadcasts": {
-    "ALA:ESP": [
+    "MGA:ESP": [
+      "DAZN"
+    ],
+    "ALA:ATM": [
       "Movistar LALIGA"
     ],
-    "RAC:DEP": [
-      "Movistar LALIGA"
+    "BAR:GET": [
+      "DAZN"
     ],
-    "RAY:LEV": [
-      "Movistar LALIGA"
-    ],
-    "VIL:RSO": [
-      "Movistar LALIGA"
-    ],
-    "BAR:CEL": [
+    "RMA:VIL": [
       "Movistar LALIGA",
       "Movistar Plus+",
       "Orange Fútbol 1"
     ],
-    "OSA:ELC": [
+    "ELC:CEL": [
       "Movistar LALIGA"
     ],
-    "ATH:RMA": [
+    "RSO:DEP": [
+      "DAZN"
+    ],
+    "BET:OSA": [
       "Movistar LALIGA"
     ],
-    "GET:VAL": [
+    "RAC:VAL": [
+      "DAZN"
+    ],
+    "LEV:SEV": [
       "Movistar LALIGA"
     ],
-    "ATM:BET": [
-      "Movistar LALIGA"
-    ],
-    "SEV:MGA": [
+    "RAY:ATH": [
       "DAZN EN ABIERTO",
-      "Movistar LALIGA"
+      "DAZN"
     ]
   }
 }
