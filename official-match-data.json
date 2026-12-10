@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T13:38:29.858366Z",
+  "updated": "2026-12-10T04:35:48.860212Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -1318,26 +1318,102 @@
       "round": 8,
       "home": "RAY",
       "away": "ATH",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 5,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "goal",
+          "text": "¡Gooooool! Rayo Vallecano 0, Athletic Club 5. Alex Berenguer (Athletic Club) remate con la izquierda desde el centro del área al centro de la portería. Asistencia de Nico Serrano después de un pase en profundidad."
+        },
+        {
+          "minute": "84'",
+          "type": "yellow",
+          "text": "Jesús Areso (Athletic Club) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "73'",
+          "type": "goal",
+          "text": "¡Gooooool! Rayo Vallecano 0, Athletic Club 4. Aymeric Laporte (Athletic Club) remate de cabeza desde el centro del área por el lado derecho de la portería. Asistencia de Alex Berenguer con un centro al área tras un saque de esquina."
+        },
+        {
+          "minute": "64'",
+          "type": "goal",
+          "text": "¡Gooooool! Rayo Vallecano 0, Athletic Club 3. Iñigo Ruiz de Galarreta (Athletic Club) remate de cabeza desde muy cerca al centro de la portería. Asistencia de Alejandro Rego tras un saque de esquina."
+        },
+        {
+          "minute": "45'",
+          "type": "goal",
+          "text": "¡Gooooool! Rayo Vallecano 0, Athletic Club 2. Oihan Sancet (Athletic Club) remate con la derecha desde fuera del área a la escuadra izquierda. Asistencia de Iñaki Williams."
+        },
+        {
+          "minute": "44'",
+          "type": "yellow",
+          "text": "Beñat Gerenabarrena (Athletic Club) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "44'",
+          "type": "yellow",
+          "text": "Unai López (Rayo Vallecano) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "37'",
+          "type": "goal",
+          "text": "¡Gooooool! Rayo Vallecano 0, Athletic Club 1. Beñat Gerenabarrena (Athletic Club) remate con la derecha desde el centro del área por bajo, junto al palo izquierdo. Asistencia de Oihan Sancet."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "49.9%",
+          "away": "50.1%"
+        },
+        {
+          "name": "Remates",
+          "home": "15",
+          "away": "9"
+        },
+        {
+          "name": "Efectividad",
+          "home": "0.0%",
+          "away": "62.5%"
+        },
+        {
           "name": "Faltas",
-          "home": "16",
-          "away": "167"
+          "home": "8",
+          "away": "18"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "5",
-          "away": "1º"
+          "home": "1",
+          "away": "2"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "6",
+          "away": "3"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "3",
+          "away": "7"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8",
       "source": "LALIGA oficial",
-      "updated": "2026-12-08T15:56:02.196396Z"
+      "updated": "2026-12-10T04:35:45.795828Z"
     },
     "8:RMA:VIL": {
       "round": 8,
@@ -1584,7 +1660,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-madrid-7",
       "source": "LALIGA oficial",
-      "updated": "2026-12-08T15:56:01.168890Z"
+      "updated": "2026-12-10T04:35:44.508559Z"
     },
     "7:DEP:BET": {
       "round": 7,
@@ -9346,7 +9422,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-madrid-10",
       "source": "LALIGA oficial",
-      "updated": "2026-12-08T15:56:07.304629Z"
+      "updated": "2026-12-10T04:35:48.860173Z"
     },
     "10:CEL:BET": {
       "round": 10,
@@ -15018,8 +15094,8 @@
   "warnings": [],
   "meta": {
     "roundLimit": 15,
-    "checkedThisRun": 0,
-    "updatedThisRun": 0,
+    "checkedThisRun": 3,
+    "updatedThisRun": 3,
     "maxPerRun": 18
   }
 }
