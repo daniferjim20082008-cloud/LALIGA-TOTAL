@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:13:19.743548Z",
+  "updated": "2026-12-11T10:16:51.555252Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -1660,7 +1660,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-madrid-7",
       "source": "LALIGA oficial",
-      "updated": "2026-12-10T04:35:44.508559Z"
+      "updated": "2026-12-11T10:16:42.272394Z"
     },
     "7:DEP:BET": {
       "round": 7,
@@ -15089,13 +15089,241 @@
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-real-sociedad-15",
       "source": "LALIGA oficial",
       "updated": "2026-12-06T00:23:07.393920Z"
+    },
+    "16:ATM:VAL": {
+      "round": 16,
+      "home": "ATM",
+      "away": "VAL",
+      "status": "notstarted",
+      "homeScore": null,
+      "awayScore": null,
+      "scorers": [],
+      "incidents": [],
+      "statistics": [
+        {
+          "name": "Faltas",
+          "home": "21",
+          "away": "169"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "5",
+          "away": "1º"
+        }
+      ],
+      "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-valencia-cf-16",
+      "source": "LALIGA oficial",
+      "updated": "2026-12-11T10:16:06.694047Z"
+    },
+    "16:BET:RAC": {
+      "round": 16,
+      "home": "BET",
+      "away": "RAC",
+      "status": "notstarted",
+      "homeScore": null,
+      "awayScore": null,
+      "scorers": [],
+      "incidents": [],
+      "statistics": [
+        {
+          "name": "Faltas",
+          "home": "35",
+          "away": "184"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "5",
+          "away": "1º"
+        }
+      ],
+      "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-betis-r-racing-club-16",
+      "source": "LALIGA oficial",
+      "updated": "2026-12-11T10:16:08.808700Z"
+    },
+    "16:DEP:ATH": {
+      "round": 16,
+      "home": "DEP",
+      "away": "ATH",
+      "status": "notstarted",
+      "homeScore": null,
+      "awayScore": null,
+      "scorers": [],
+      "incidents": [],
+      "statistics": [
+        {
+          "name": "Faltas",
+          "home": "16",
+          "away": "180"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "5",
+          "away": "1º"
+        }
+      ],
+      "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-athletic-club-16",
+      "source": "LALIGA oficial",
+      "updated": "2026-12-11T10:16:13.222863Z"
+    },
+    "16:ELC:SEV": {
+      "round": 16,
+      "home": "ELC",
+      "away": "SEV",
+      "status": "notstarted",
+      "homeScore": null,
+      "awayScore": null,
+      "scorers": [],
+      "incidents": [],
+      "statistics": [
+        {
+          "name": "Faltas",
+          "home": "23",
+          "away": "190"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "4",
+          "away": "1º"
+        }
+      ],
+      "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-elche-cf-sevilla-fc-16",
+      "source": "LALIGA oficial",
+      "updated": "2026-12-11T10:16:15.819403Z"
+    },
+    "16:ESP:CEL": {
+      "round": 16,
+      "home": "ESP",
+      "away": "CEL",
+      "status": "notstarted",
+      "homeScore": null,
+      "awayScore": null,
+      "scorers": [],
+      "incidents": [],
+      "statistics": [
+        {
+          "name": "Faltas",
+          "home": "18",
+          "away": "170"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "5",
+          "away": "1º"
+        }
+      ],
+      "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16",
+      "source": "LALIGA oficial",
+      "updated": "2026-12-11T10:16:18.572575Z"
+    },
+    "16:LEV:ALA": {
+      "round": 16,
+      "home": "LEV",
+      "away": "ALA",
+      "status": "notstarted",
+      "homeScore": null,
+      "awayScore": null,
+      "scorers": [],
+      "incidents": [],
+      "statistics": [
+        {
+          "name": "Faltas",
+          "home": "21",
+          "away": "166"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "4",
+          "away": "1º"
+        }
+      ],
+      "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-levante-ud-deportivo-alaves-16",
+      "source": "LALIGA oficial",
+      "updated": "2026-12-11T10:16:21.629178Z"
+    },
+    "16:RMA:OSA": {
+      "round": 16,
+      "home": "RMA",
+      "away": "OSA",
+      "status": "notstarted",
+      "homeScore": null,
+      "awayScore": null,
+      "scorers": [],
+      "incidents": [],
+      "statistics": [
+        {
+          "name": "Faltas",
+          "home": "24",
+          "away": "231"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "4",
+          "away": "1º"
+        }
+      ],
+      "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-ca-osasuna-16",
+      "source": "LALIGA oficial",
+      "updated": "2026-12-11T10:16:32.990523Z"
+    },
+    "16:RSO:GET": {
+      "round": 16,
+      "home": "RSO",
+      "away": "GET",
+      "status": "notstarted",
+      "homeScore": null,
+      "awayScore": null,
+      "scorers": [],
+      "incidents": [],
+      "statistics": [
+        {
+          "name": "Faltas",
+          "home": "24",
+          "away": "151"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "5",
+          "away": "1º"
+        }
+      ],
+      "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-getafe-cf-16",
+      "source": "LALIGA oficial",
+      "updated": "2026-12-11T10:16:35.043292Z"
+    },
+    "16:VIL:RAY": {
+      "round": 16,
+      "home": "VIL",
+      "away": "RAY",
+      "status": "notstarted",
+      "homeScore": null,
+      "awayScore": null,
+      "scorers": [],
+      "incidents": [],
+      "statistics": [
+        {
+          "name": "Faltas",
+          "home": "28",
+          "away": "174"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "5",
+          "away": "1º"
+        }
+      ],
+      "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-rayo-vallecano-16",
+      "source": "LALIGA oficial",
+      "updated": "2026-12-11T10:16:36.924971Z"
     }
   },
-  "warnings": [],
+  "warnings": [
+    "16:MGA:BAR: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-malaga-cf-fc-barcelona-16: The read operation timed out",
+    "10:BAR:RMA: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-madrid-10: The read operation timed out"
+  ],
   "meta": {
-    "roundLimit": 15,
-    "checkedThisRun": 0,
-    "updatedThisRun": 0,
+    "roundLimit": 16,
+    "checkedThisRun": 12,
+    "updatedThisRun": 10,
     "maxPerRun": 18
   }
 }
