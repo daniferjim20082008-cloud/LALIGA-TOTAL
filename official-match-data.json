@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:33:16.748127Z",
+  "updated": "2026-12-12T18:56:42.520257Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -1660,7 +1660,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-madrid-7",
       "source": "LALIGA oficial",
-      "updated": "2026-12-11T10:16:42.272394Z"
+      "updated": "2026-12-12T18:56:42.520225Z"
     },
     "7:DEP:BET": {
       "round": 7,
@@ -15138,7 +15138,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-betis-r-racing-club-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T03:32:48.295565Z"
+      "updated": "2026-12-12T18:55:46.651166Z"
     },
     "16:DEP:ATH": {
       "round": 16,
@@ -15163,7 +15163,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-athletic-club-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T03:32:51.730229Z"
+      "updated": "2026-12-12T18:55:53.971172Z"
     },
     "16:ELC:SEV": {
       "round": 16,
@@ -15264,32 +15264,143 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T03:32:57.509611Z"
+      "updated": "2026-12-12T18:56:03.787276Z"
     },
     "16:LEV:ALA": {
       "round": 16,
       "home": "LEV",
       "away": "ALA",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 3,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Carlos Protesoni (Deportivo Alavés) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "90'",
+          "type": "goal",
+          "text": "¡Gooooool! Levante UD 3, Deportivo Alavés 3. Toni Martínez (Deportivo Alavés) convirtió el penalti remate con la derecha por el centro de la portería."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Mathew Ryan (Levante UD) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Hugo Sotelo (Levante UD) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Jon Ander Olasagasti (Levante UD) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "90'",
+          "type": "red",
+          "text": "Antonio Sivera (Deportivo Alavés) ha visto tarjeta roja."
+        },
+        {
+          "minute": "89'",
+          "type": "yellow",
+          "text": "Dani Requena (Levante UD) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "88'",
+          "type": "yellow",
+          "text": "Ville Koski (Deportivo Alavés) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "80'",
+          "type": "yellow",
+          "text": "Karl Etta Eyong (Levante UD) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "71'",
+          "type": "yellow",
+          "text": "Álex Primo (Levante UD) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "64'",
+          "type": "goal",
+          "text": "¡Gooooool! Levante UD 3, Deportivo Alavés 2. Toni Martínez (Deportivo Alavés) convirtió el penalti remate con la derecha por bajo, junto al palo izquierdo."
+        },
+        {
+          "minute": "56'",
+          "type": "goal",
+          "text": "¡Gooooool! Levante UD 3, Deportivo Alavés 1. Toni Martínez (Deportivo Alavés) remate con la derecha desde el centro del área por bajo, junto al palo izquierdo. Asistencia de Ángel Pérez."
+        },
+        {
+          "minute": "51'",
+          "type": "goal",
+          "text": "¡Gooooool! Levante UD 3, Deportivo Alavés 0. Petar Ratkov (Levante UD) remate de cabeza desde el centro del área por el lado derecho de la portería. Asistencia de Nacho Pérez con un centro al área."
+        },
+        {
+          "minute": "18'",
+          "type": "goal",
+          "text": "¡Gooooool! Levante UD 2, Deportivo Alavés 0. Petar Ratkov (Levante UD) remate con la derecha desde el centro del área al centro de la portería."
+        },
+        {
+          "minute": "5'",
+          "type": "goal",
+          "text": "¡Gooooool! Levante UD 1, Deportivo Alavés 0. Petar Ratkov (Levante UD) remate con la izquierda desde fuera del área a la escuadra derecha. Asistencia de Adrián de la Fuente tras un contraataque."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "43.1%",
+          "away": "56.9%"
+        },
+        {
+          "name": "Remates",
+          "home": "15",
+          "away": "9"
+        },
+        {
+          "name": "Efectividad",
+          "home": "27.3%",
+          "away": "42.9%"
+        },
+        {
           "name": "Faltas",
-          "home": "21",
-          "away": "166"
+          "home": "14",
+          "away": "20"
         },
         {
           "name": "Tarjetas amarillas",
+          "home": "6",
+          "away": "2"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "1"
+        },
+        {
+          "name": "Fueras de juego",
           "home": "4",
-          "away": "1º"
+          "away": "3"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "2",
+          "away": "2"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "2 (2)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-levante-ud-deportivo-alaves-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T03:33:00.148255Z"
+      "updated": "2026-12-12T18:56:07.820990Z"
     },
     "16:RMA:OSA": {
       "round": 16,
@@ -15339,64 +15450,163 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-getafe-cf-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T03:33:07.220570Z"
+      "updated": "2026-12-12T18:56:29.381587Z"
     },
     "16:VIL:RAY": {
       "round": 16,
       "home": "VIL",
       "away": "RAY",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 0,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "goal",
+          "text": "¡Gooooool! Villarreal 2, Rayo Vallecano 0. Pape Gueye (Villarreal) remate con la izquierda desde fuera del área por bajo, junto al palo izquierdo. Asistencia de Alex Freeman."
+        },
+        {
+          "minute": "81'",
+          "type": "yellow",
+          "text": "Pedro Díaz (Rayo Vallecano) segunda tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "76'",
+          "type": "yellow",
+          "text": "Luiz Júnior (Villarreal) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "70'",
+          "type": "yellow",
+          "text": "Pathé Ciss (Rayo Vallecano) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "67'",
+          "type": "yellow",
+          "text": "Sergi Cardona (Villarreal) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "65'",
+          "type": "yellow",
+          "text": "Sergio Camello (Rayo Vallecano) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "45'",
+          "type": "yellow",
+          "text": "Pedro Díaz (Rayo Vallecano) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "18'",
+          "type": "goal",
+          "text": "¡Gooooool! Villarreal 1, Rayo Vallecano 0. Nicolas Pepe (Villarreal) remate con la izquierda desde el lado derecho del interior del área a la escuadra izquierda. Asistencia de Alberto Moleiro."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "65.9%",
+          "away": "34.1%"
+        },
+        {
+          "name": "Remates",
+          "home": "23",
+          "away": "13"
+        },
+        {
+          "name": "Efectividad",
+          "home": "14.3%",
+          "away": "0.0%"
+        },
+        {
           "name": "Faltas",
-          "home": "28",
-          "away": "174"
+          "home": "13",
+          "away": "15"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "5",
-          "away": "1º"
+          "home": "2",
+          "away": "2"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "1"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "0",
+          "away": "1"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "9",
+          "away": "5"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-rayo-vallecano-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T03:33:10.179656Z"
+      "updated": "2026-12-12T18:56:32.775656Z"
     },
     "16:MGA:BAR": {
       "round": 16,
       "home": "MGA",
       "away": "BAR",
-      "status": "notstarted",
+      "status": "unknown",
       "homeScore": null,
       "awayScore": null,
       "scorers": [],
-      "incidents": [],
-      "statistics": [
+      "incidents": [
         {
-          "name": "Faltas",
-          "home": "18",
-          "away": "166"
+          "minute": "57'",
+          "type": "yellow",
+          "text": "Carlos Puga (Málaga CF) ha visto tarjeta amarilla por juego peligroso."
         },
         {
-          "name": "Tarjetas amarillas",
-          "home": "4",
-          "away": "1º"
+          "minute": "45'",
+          "type": "goal",
+          "text": "¡Gooooool! Málaga CF 0, Barcelona 3. Raphinha (Barcelona) convirtió el penalti remate con la izquierda por bajo, junto al palo izquierdo."
+        },
+        {
+          "minute": "45'",
+          "type": "yellow",
+          "text": "Alfonso Herrero (Málaga CF) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "45'",
+          "type": "yellow",
+          "text": "Rafa Rodríguez (Málaga CF) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "33'",
+          "type": "goal",
+          "text": "¡Gooooool! Málaga CF 0, Barcelona 2. Fermín López (Barcelona) remate de cabeza desde muy cerca por bajo, junto al palo izquierdo. Asistencia de Gerard Martín con un pase de cabeza."
+        },
+        {
+          "minute": "15'",
+          "type": "goal",
+          "text": "¡Gooooool! Málaga CF 0, Barcelona 1. Fermín López (Barcelona) remate con la derecha desde el centro del área por el centro de la portería. Asistencia de Raphinha."
         }
       ],
+      "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-malaga-cf-fc-barcelona-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T03:32:44.028510Z"
+      "updated": "2026-12-12T18:56:14.364044Z"
     }
   },
-  "warnings": [],
+  "warnings": [
+    "16:ATM:VAL: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-valencia-cf-16: The read operation timed out",
+    "16:RMA:OSA: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-ca-osasuna-16: The read operation timed out"
+  ],
   "meta": {
     "roundLimit": 16,
-    "checkedThisRun": 11,
-    "updatedThisRun": 11,
+    "checkedThisRun": 10,
+    "updatedThisRun": 8,
     "maxPerRun": 18
   }
 }
