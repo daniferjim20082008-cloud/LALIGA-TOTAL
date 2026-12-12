@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:16:51.555252Z",
+  "updated": "2026-12-12T03:33:16.748127Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -9422,7 +9422,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-madrid-10",
       "source": "LALIGA oficial",
-      "updated": "2026-12-10T04:35:48.860173Z"
+      "updated": "2026-12-12T03:33:16.748086Z"
     },
     "10:CEL:BET": {
       "round": 10,
@@ -15113,7 +15113,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-valencia-cf-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-11T10:16:06.694047Z"
+      "updated": "2026-12-12T03:32:46.328425Z"
     },
     "16:BET:RAC": {
       "round": 16,
@@ -15138,7 +15138,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-betis-r-racing-club-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-11T10:16:08.808700Z"
+      "updated": "2026-12-12T03:32:48.295565Z"
     },
     "16:DEP:ATH": {
       "round": 16,
@@ -15163,32 +15163,83 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-athletic-club-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-11T10:16:13.222863Z"
+      "updated": "2026-12-12T03:32:51.730229Z"
     },
     "16:ELC:SEV": {
       "round": 16,
       "home": "ELC",
       "away": "SEV",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 0,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "65'",
+          "type": "yellow",
+          "text": "Federico Redondo (Elche) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "54'",
+          "type": "yellow",
+          "text": "Marc Aguado (Elche) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "42'",
+          "type": "yellow",
+          "text": "Gabriel Suazo (Sevilla) ha visto tarjeta amarilla por juego peligroso."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "61.1%",
+          "away": "38.9%"
+        },
+        {
+          "name": "Remates",
+          "home": "14",
+          "away": "9"
+        },
+        {
+          "name": "Efectividad",
+          "home": "0.0%",
+          "away": "0.0%"
+        },
+        {
           "name": "Faltas",
-          "home": "23",
-          "away": "190"
+          "home": "16",
+          "away": "13"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "4",
-          "away": "1º"
+          "home": "2",
+          "away": "1"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "1",
+          "away": "1"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "6",
+          "away": "1"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-elche-cf-sevilla-fc-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-11T10:16:15.819403Z"
+      "updated": "2026-12-12T03:32:54.298597Z"
     },
     "16:ESP:CEL": {
       "round": 16,
@@ -15213,7 +15264,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-11T10:16:18.572575Z"
+      "updated": "2026-12-12T03:32:57.509611Z"
     },
     "16:LEV:ALA": {
       "round": 16,
@@ -15238,7 +15289,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-levante-ud-deportivo-alaves-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-11T10:16:21.629178Z"
+      "updated": "2026-12-12T03:33:00.148255Z"
     },
     "16:RMA:OSA": {
       "round": 16,
@@ -15263,7 +15314,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-ca-osasuna-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-11T10:16:32.990523Z"
+      "updated": "2026-12-12T03:33:03.272112Z"
     },
     "16:RSO:GET": {
       "round": 16,
@@ -15288,7 +15339,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-getafe-cf-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-11T10:16:35.043292Z"
+      "updated": "2026-12-12T03:33:07.220570Z"
     },
     "16:VIL:RAY": {
       "round": 16,
@@ -15313,17 +15364,39 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-rayo-vallecano-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-11T10:16:36.924971Z"
+      "updated": "2026-12-12T03:33:10.179656Z"
+    },
+    "16:MGA:BAR": {
+      "round": 16,
+      "home": "MGA",
+      "away": "BAR",
+      "status": "notstarted",
+      "homeScore": null,
+      "awayScore": null,
+      "scorers": [],
+      "incidents": [],
+      "statistics": [
+        {
+          "name": "Faltas",
+          "home": "18",
+          "away": "166"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "4",
+          "away": "1º"
+        }
+      ],
+      "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-malaga-cf-fc-barcelona-16",
+      "source": "LALIGA oficial",
+      "updated": "2026-12-12T03:32:44.028510Z"
     }
   },
-  "warnings": [
-    "16:MGA:BAR: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-malaga-cf-fc-barcelona-16: The read operation timed out",
-    "10:BAR:RMA: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-madrid-10: The read operation timed out"
-  ],
+  "warnings": [],
   "meta": {
     "roundLimit": 16,
-    "checkedThisRun": 12,
-    "updatedThisRun": 10,
+    "checkedThisRun": 11,
+    "updatedThisRun": 11,
     "maxPerRun": 18
   }
 }
