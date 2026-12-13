@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:50:47.962538Z",
+  "updated": "2026-12-13T23:24:01.180820Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -1660,7 +1660,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-madrid-7",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T18:56:42.520225Z"
+      "updated": "2026-12-13T23:24:01.180775Z"
     },
     "7:DEP:BET": {
       "round": 7,
@@ -15094,26 +15094,112 @@
       "round": 16,
       "home": "ATM",
       "away": "VAL",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 2,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Jonathan David (Atlético de Madrid) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "87'",
+          "type": "red",
+          "text": "Hugo Duro (Valencia) ha visto tarjeta roja."
+        },
+        {
+          "minute": "45'",
+          "type": "yellow",
+          "text": "Giuliano Simeone (Atlético de Madrid) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "44'",
+          "type": "goal",
+          "text": "¡Gooooool! Atlético de Madrid 2, Valencia 2. Arnaut Danjuma (Valencia) remate con la derecha desde muy cerca a la escuadra izquierda tras botar una falta."
+        },
+        {
+          "minute": "42'",
+          "type": "yellow",
+          "text": "Pablo Barrios (Atlético de Madrid) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "34'",
+          "type": "goal",
+          "text": "¡Gooooool! Atlético de Madrid 2, Valencia 1. Alejandro Grimaldo (Atlético de Madrid) marca de libre directo, remate con la izquierda a la escuadra izquierda."
+        },
+        {
+          "minute": "33'",
+          "type": "yellow",
+          "text": "Guido Rodríguez (Valencia) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "29'",
+          "type": "goal",
+          "text": "¡Gooooool! Atlético de Madrid 1, Valencia 1. Umar Sadiq (Valencia) remate con la derecha desde el lado derecho del interior del área por el lado derecho de la portería. Asistencia de Luis Rioja después de un pase en profundidad tras un contraataque."
+        },
+        {
+          "minute": "18'",
+          "type": "goal",
+          "text": "Gol en propia puerta de Copete, Valencia. Atlético de Madrid 1, Valencia 0."
+        },
+        {
+          "minute": "5'",
+          "type": "goal",
+          "text": "GOL ANULADO POR EL VAR: Arnaut Danjuma (Valencia) ha marcado pero tras la revisión del VAR el gol no sube al marcador."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "63.3%",
+          "away": "36.7%"
+        },
+        {
+          "name": "Remates",
+          "home": "12",
+          "away": "4"
+        },
+        {
+          "name": "Efectividad",
+          "home": "18.2%",
+          "away": "66.7%"
+        },
+        {
           "name": "Faltas",
-          "home": "21",
-          "away": "169"
+          "home": "14",
+          "away": "13"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "5",
-          "away": "1º"
+          "home": "3",
+          "away": "1"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "1"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "0",
+          "away": "3"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "3",
+          "away": "2"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-valencia-cf-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-13T07:50:34.382982Z"
+      "updated": "2026-12-13T23:23:46.414859Z"
     },
     "16:BET:RAC": {
       "round": 16,
@@ -15195,26 +15281,92 @@
       "round": 16,
       "home": "DEP",
       "away": "ATH",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "87'",
+          "type": "yellow",
+          "text": "Luismi Cruz (Deportivo de A Coruña) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "85'",
+          "type": "goal",
+          "text": "Gol en propia puerta de Diego Villares, Deportivo de A Coruña. Deportivo de A Coruña 1, Athletic Club 1."
+        },
+        {
+          "minute": "82'",
+          "type": "yellow",
+          "text": "José María Giménez (Deportivo de A Coruña) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "56'",
+          "type": "yellow",
+          "text": "Aitor Paredes (Athletic Club) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "19'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo de A Coruña 1, Athletic Club 0. Bil Nsongo (Deportivo de A Coruña) remate con la derecha desde fuera del área por bajo, junto al palo izquierdo. Asistencia de Miguel Loureiro."
+        },
+        {
+          "minute": "17'",
+          "type": "goal",
+          "text": "GOL ANULADO POR EL VAR: Iñaki Williams (Athletic Club) ha marcado pero tras la revisión del VAR el gol no sube al marcador."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "29.3%",
+          "away": "70.7%"
+        },
+        {
+          "name": "Remates",
+          "home": "4",
+          "away": "25"
+        },
+        {
+          "name": "Efectividad",
+          "home": "25.0%",
+          "away": "6.3%"
+        },
+        {
           "name": "Faltas",
-          "home": "16",
-          "away": "180"
+          "home": "6",
+          "away": "14"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "5",
-          "away": "1º"
+          "home": "2",
+          "away": "1"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "4",
+          "away": "1"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "2",
+          "away": "8"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-athletic-club-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-13T07:50:38.247484Z"
+      "updated": "2026-12-13T23:23:49.204584Z"
     },
     "16:ELC:SEV": {
       "round": 16,
@@ -15315,7 +15467,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-13T07:50:39.537375Z"
+      "updated": "2026-12-13T23:23:53.137725Z"
     },
     "16:LEV:ALA": {
       "round": 16,
@@ -15457,51 +15609,223 @@
       "round": 16,
       "home": "RMA",
       "away": "OSA",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 5,
+      "awayScore": 0,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "87'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Madrid 5, Osasuna 0. Carlos Espí (Real Madrid) remate con la derecha desde el centro del área por bajo, junto al palo izquierdo.El gol ha subido al marcador tras la revisión del VAR"
+        },
+        {
+          "minute": "77'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Madrid 4, Osasuna 0. Vinícius Júnior (Real Madrid) remate con la derecha desde fuera del área a la escuadra derecha. Asistencia de Jude Bellingham."
+        },
+        {
+          "minute": "73'",
+          "type": "yellow",
+          "text": "Álvaro Carreras (Real Madrid) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "69'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Madrid 3, Osasuna 0. Arda Güler (Real Madrid) remate con la izquierda desde fuera del área por el lado derecho de la portería. Asistencia de Jude Bellingham."
+        },
+        {
+          "minute": "51'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Madrid 2, Osasuna 0. Bernardo Silva (Real Madrid) remate con la izquierda desde muy cerca por el centro de la portería. Asistencia de Arda Güler."
+        },
+        {
+          "minute": "27'",
+          "type": "yellow",
+          "text": "Valentin Rosier (Osasuna) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "23'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Madrid 1, Osasuna 0. Kylian Mbappé (Real Madrid) convirtió el penalti remate con la derecha por bajo, junto al palo izquierdo."
+        },
+        {
+          "minute": "20'",
+          "type": "yellow",
+          "text": "Raúl Moro (Osasuna) ha visto tarjeta amarilla."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "63.7%",
+          "away": "36.3%"
+        },
+        {
+          "name": "Remates",
+          "home": "29",
+          "away": "7"
+        },
+        {
+          "name": "Efectividad",
+          "home": "21.7%",
+          "away": "0.0%"
+        },
+        {
           "name": "Faltas",
-          "home": "24",
-          "away": "231"
+          "home": "13",
+          "away": "17"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "4",
-          "away": "1º"
+          "home": "1",
+          "away": "2"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "3",
+          "away": "2"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "10",
+          "away": "0"
+        },
+        {
+          "name": "Penaltis",
+          "home": "1 (1)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-ca-osasuna-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-13T07:50:43.487584Z"
+      "updated": "2026-12-13T23:23:54.942888Z"
     },
     "16:RSO:GET": {
       "round": 16,
       "home": "RSO",
       "away": "GET",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 0,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Nemanja Gudelj (Getafe) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Luka Sucic (Real Sociedad) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "88'",
+          "type": "red",
+          "text": "Davinchi (Getafe) ha visto tarjeta roja."
+        },
+        {
+          "minute": "87'",
+          "type": "red",
+          "text": "Decisión del VAR: Se revoca la Tarjeta Roja Davinchi (Getafe)."
+        },
+        {
+          "minute": "63'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Sociedad 2, Getafe 0. Mikel Oyarzabal (Real Sociedad) convirtió el penalti remate con la izquierda al centro de la portería."
+        },
+        {
+          "minute": "62'",
+          "type": "yellow",
+          "text": "Zaid Romero (Getafe) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "53'",
+          "type": "yellow",
+          "text": "Jon Gorrotxategi (Real Sociedad) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "45'",
+          "type": "yellow",
+          "text": "Martín Satriano (Getafe) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "36'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Sociedad 1, Getafe 0. Carlos Soler (Real Sociedad) remate con la derecha desde el centro del área a la escuadra derecha. Asistencia de Orri Óskarsson."
+        },
+        {
+          "minute": "32'",
+          "type": "yellow",
+          "text": "Carlos Soler (Real Sociedad) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "32'",
+          "type": "yellow",
+          "text": "Mamadou Sarr (Real Sociedad) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "17'",
+          "type": "yellow",
+          "text": "Aihen Muñoz (Real Sociedad) ha visto tarjeta amarilla por juego peligroso."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "71.5%",
+          "away": "28.5%"
+        },
+        {
+          "name": "Remates",
+          "home": "13",
+          "away": "12"
+        },
+        {
+          "name": "Efectividad",
+          "home": "18.2%",
+          "away": "0.0%"
+        },
+        {
           "name": "Faltas",
-          "home": "24",
-          "away": "151"
+          "home": "11",
+          "away": "18"
         },
         {
           "name": "Tarjetas amarillas",
           "home": "5",
-          "away": "1º"
+          "away": "3"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "1"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "1",
+          "away": "1"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "10",
+          "away": "3"
+        },
+        {
+          "name": "Penaltis",
+          "home": "1 (1)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-getafe-cf-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-13T07:50:44.638155Z"
+      "updated": "2026-12-13T23:23:57.129697Z"
     },
     "16:VIL:RAY": {
       "round": 16,
@@ -15719,8 +16043,8 @@
   "warnings": [],
   "meta": {
     "roundLimit": 16,
-    "checkedThisRun": 8,
-    "updatedThisRun": 8,
+    "checkedThisRun": 6,
+    "updatedThisRun": 6,
     "maxPerRun": 18
   }
 }
