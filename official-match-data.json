@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:56:42.520257Z",
+  "updated": "2026-12-13T07:50:47.962538Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -9422,7 +9422,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-madrid-10",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T03:33:16.748086Z"
+      "updated": "2026-12-13T07:50:47.962503Z"
     },
     "10:CEL:BET": {
       "round": 10,
@@ -15113,32 +15113,83 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-valencia-cf-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T03:32:46.328425Z"
+      "updated": "2026-12-13T07:50:34.382982Z"
     },
     "16:BET:RAC": {
       "round": 16,
       "home": "BET",
       "away": "RAC",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "66'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Betis 1, Racing de Santander 1. Isco (Real Betis) remate con la derecha desde el centro del área al centro de la portería. Asistencia de Aitor Ruibal."
+        },
+        {
+          "minute": "30'",
+          "type": "goal",
+          "text": "¡Gooooool! Real Betis 0, Racing de Santander 1. Yassir Zabiri (Racing de Santander) remate con la derecha desde el lado derecho del interior del área por el lado derecho de la portería. Asistencia de Iñigo Vicente."
+        },
+        {
+          "minute": "18'",
+          "type": "yellow",
+          "text": "Facu González (Racing de Santander) ha visto tarjeta amarilla por juego peligroso."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "59.6%",
+          "away": "40.4%"
+        },
+        {
+          "name": "Remates",
+          "home": "23",
+          "away": "8"
+        },
+        {
+          "name": "Efectividad",
+          "home": "5.9%",
+          "away": "16.7%"
+        },
+        {
           "name": "Faltas",
-          "home": "35",
-          "away": "184"
+          "home": "6",
+          "away": "5"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "5",
-          "away": "1º"
+          "home": "0",
+          "away": "1"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "2",
+          "away": "2"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "7",
+          "away": "2"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-betis-r-racing-club-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T18:55:46.651166Z"
+      "updated": "2026-12-13T07:50:35.939005Z"
     },
     "16:DEP:ATH": {
       "round": 16,
@@ -15163,7 +15214,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-athletic-club-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T18:55:53.971172Z"
+      "updated": "2026-12-13T07:50:38.247484Z"
     },
     "16:ELC:SEV": {
       "round": 16,
@@ -15264,7 +15315,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T18:56:03.787276Z"
+      "updated": "2026-12-13T07:50:39.537375Z"
     },
     "16:LEV:ALA": {
       "round": 16,
@@ -15425,7 +15476,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-ca-osasuna-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T03:33:03.272112Z"
+      "updated": "2026-12-13T07:50:43.487584Z"
     },
     "16:RSO:GET": {
       "round": 16,
@@ -15450,7 +15501,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-getafe-cf-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T18:56:29.381587Z"
+      "updated": "2026-12-13T07:50:44.638155Z"
     },
     "16:VIL:RAY": {
       "round": 16,
@@ -15557,11 +15608,31 @@
       "round": 16,
       "home": "MGA",
       "away": "BAR",
-      "status": "unknown",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 6,
       "scorers": [],
       "incidents": [
+        {
+          "minute": "85'",
+          "type": "goal",
+          "text": "¡Gooooool! Málaga CF 0, Barcelona 6. Karim Adeyemi (Barcelona) remate con la izquierda desde el lado izquierdo del interior del área al centro de la portería. Asistencia de Alejandro Balde."
+        },
+        {
+          "minute": "82'",
+          "type": "yellow",
+          "text": "Joaquín Muñoz (Málaga CF) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "80'",
+          "type": "goal",
+          "text": "¡Gooooool! Málaga CF 0, Barcelona 5. Gabriel Jesus (Barcelona) remate con la derecha desde el centro del área por bajo, junto al palo izquierdo. Asistencia de Karim Adeyemi."
+        },
+        {
+          "minute": "76'",
+          "type": "goal",
+          "text": "¡Gooooool! Málaga CF 0, Barcelona 4. Gabriel Jesus (Barcelona) remate con la derecha a quemarropa desde el lado derecho por el centro de la portería. Asistencia de João Cancelo con un centro al área."
+        },
         {
           "minute": "57'",
           "type": "yellow",
@@ -15593,19 +15664,62 @@
           "text": "¡Gooooool! Málaga CF 0, Barcelona 1. Fermín López (Barcelona) remate con la derecha desde el centro del área por el centro de la portería. Asistencia de Raphinha."
         }
       ],
-      "statistics": [],
+      "statistics": [
+        {
+          "name": "Posesión",
+          "home": "19.8%",
+          "away": "80.2%"
+        },
+        {
+          "name": "Remates",
+          "home": "7",
+          "away": "21"
+        },
+        {
+          "name": "Efectividad",
+          "home": "0.0%",
+          "away": "33.3%"
+        },
+        {
+          "name": "Faltas",
+          "home": "15",
+          "away": "6"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "4",
+          "away": "0"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "7",
+          "away": "2"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "2",
+          "away": "5"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "1 (1)"
+        }
+      ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-malaga-cf-fc-barcelona-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-12T18:56:14.364044Z"
+      "updated": "2026-12-13T07:50:41.595492Z"
     }
   },
-  "warnings": [
-    "16:ATM:VAL: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-valencia-cf-16: The read operation timed out",
-    "16:RMA:OSA: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-ca-osasuna-16: The read operation timed out"
-  ],
+  "warnings": [],
   "meta": {
     "roundLimit": 16,
-    "checkedThisRun": 10,
+    "checkedThisRun": 8,
     "updatedThisRun": 8,
     "maxPerRun": 18
   }
