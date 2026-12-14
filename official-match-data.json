@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T23:24:01.180820Z",
+  "updated": "2026-12-14T10:54:47.441915Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -9422,7 +9422,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-madrid-10",
       "source": "LALIGA oficial",
-      "updated": "2026-12-13T07:50:47.962503Z"
+      "updated": "2026-12-14T10:54:47.441876Z"
     },
     "10:CEL:BET": {
       "round": 10,
@@ -15467,7 +15467,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-13T23:23:53.137725Z"
+      "updated": "2026-12-14T10:54:37.078496Z"
     },
     "16:LEV:ALA": {
       "round": 16,
@@ -16043,8 +16043,8 @@
   "warnings": [],
   "meta": {
     "roundLimit": 16,
-    "checkedThisRun": 6,
-    "updatedThisRun": 6,
+    "checkedThisRun": 2,
+    "updatedThisRun": 2,
     "maxPerRun": 18
   }
 }
