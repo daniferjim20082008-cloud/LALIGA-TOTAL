@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T10:54:47.441915Z",
+  "updated": "2026-12-15T08:10:36.716193Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -1660,7 +1660,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-madrid-7",
       "source": "LALIGA oficial",
-      "updated": "2026-12-13T23:24:01.180775Z"
+      "updated": "2026-12-15T08:10:36.716161Z"
     },
     "7:DEP:BET": {
       "round": 7,
@@ -15448,26 +15448,97 @@
       "round": 16,
       "home": "ESP",
       "away": "CEL",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Aleix Febas (Celta de Vigo) segunda tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Aleix Febas (Celta de Vigo) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Ferran Jutglà (Celta de Vigo) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "84'",
+          "type": "goal",
+          "text": "¡Gooooool! Espanyol 1, Celta de Vigo 1. Ilaix Moriba (Celta de Vigo) remate con la derecha desde fuera del área por bajo, junto al palo izquierdo. Asistencia de Williot Swedberg."
+        },
+        {
+          "minute": "48'",
+          "type": "yellow",
+          "text": "Javi Hernández (Espanyol) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "25'",
+          "type": "yellow",
+          "text": "Javi Rodríguez (Celta de Vigo) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "16'",
+          "type": "goal",
+          "text": "¡Gooooool! Espanyol 1, Celta de Vigo 0. Javi Hernández (Espanyol) remate con la izquierda desde fuera del área por bajo, junto al palo izquierdo. Asistencia de Roberto Fernández."
+        }
+      ],
       "statistics": [
+        {
+          "name": "Posesión",
+          "home": "52.8%",
+          "away": "47.2%"
+        },
+        {
+          "name": "Remates",
+          "home": "21",
+          "away": "13"
+        },
+        {
+          "name": "Efectividad",
+          "home": "6.7%",
+          "away": "12.5%"
+        },
         {
           "name": "Faltas",
           "home": "18",
-          "away": "170"
+          "away": "13"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "5",
-          "away": "1º"
+          "home": "1",
+          "away": "2"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "1"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "1",
+          "away": "2"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "11",
+          "away": "7"
+        },
+        {
+          "name": "Penaltis",
+          "home": "1 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16",
       "source": "LALIGA oficial",
-      "updated": "2026-12-14T10:54:37.078496Z"
+      "updated": "2026-12-15T08:10:29.143585Z"
     },
     "16:LEV:ALA": {
       "round": 16,
