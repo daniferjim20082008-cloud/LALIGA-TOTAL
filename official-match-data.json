@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:32:33.182968Z",
+  "updated": "2026-12-17T19:58:10.453375Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -16114,8 +16114,8 @@
   "warnings": [],
   "meta": {
     "roundLimit": 16,
-    "checkedThisRun": 1,
-    "updatedThisRun": 1,
+    "checkedThisRun": 0,
+    "updatedThisRun": 0,
     "maxPerRun": 18
   }
 }
