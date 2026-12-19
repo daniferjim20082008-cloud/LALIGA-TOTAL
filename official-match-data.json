@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T08:35:41.021512Z",
+  "updated": "2026-12-19T14:39:05.790729Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -16133,7 +16133,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-elche-cf-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T08:35:20.878265Z"
+      "updated": "2026-12-19T14:38:48.971378Z"
     },
     "17:ATH:BET": {
       "round": 17,
@@ -16158,7 +16158,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T08:35:22.731193Z"
+      "updated": "2026-12-19T14:38:50.914934Z"
     },
     "17:BAR:RSO": {
       "round": 17,
@@ -16183,7 +16183,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-sociedad-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T08:35:25.479884Z"
+      "updated": "2026-12-19T14:38:51.938113Z"
     },
     "17:CEL:ATM": {
       "round": 17,
@@ -16208,7 +16208,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-atletico-de-madrid-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T08:35:27.541887Z"
+      "updated": "2026-12-19T14:38:54.588390Z"
     },
     "17:DEP:RMA": {
       "round": 17,
@@ -16233,7 +16233,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-real-madrid-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T08:35:29.373570Z"
+      "updated": "2026-12-19T14:38:56.615286Z"
     },
     "17:GET:LEV": {
       "round": 17,
@@ -16258,7 +16258,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-getafe-cf-levante-ud-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T08:35:31.393962Z"
+      "updated": "2026-12-19T14:38:58.618054Z"
     },
     "17:OSA:VIL": {
       "round": 17,
@@ -16283,7 +16283,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-ca-osasuna-villarreal-cf-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T08:35:32.884073Z"
+      "updated": "2026-12-19T14:38:59.948082Z"
     },
     "17:RAY:MGA": {
       "round": 17,
@@ -16308,32 +16308,52 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-malaga-cf-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T08:35:35.265377Z"
+      "updated": "2026-12-19T14:39:02.671896Z"
     },
     "17:SEV:RAC": {
       "round": 17,
       "home": "SEV",
       "away": "RAC",
-      "status": "notstarted",
+      "status": "unknown",
       "homeScore": null,
       "awayScore": null,
       "scorers": [],
-      "incidents": [],
-      "statistics": [
+      "incidents": [
         {
-          "name": "Faltas",
-          "home": "36",
-          "away": "202"
+          "minute": "72'",
+          "type": "yellow",
+          "text": "Lucien Agoumé (Sevilla) ha visto tarjeta amarilla."
         },
         {
-          "name": "Tarjetas amarillas",
-          "home": "5",
-          "away": "1º"
+          "minute": "61'",
+          "type": "yellow",
+          "text": "Iñigo Vicente (Racing de Santander) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "47'",
+          "type": "yellow",
+          "text": "Pedro Felipe (Racing de Santander) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "40'",
+          "type": "yellow",
+          "text": "Facu González (Racing de Santander) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "34'",
+          "type": "goal",
+          "text": "¡Gooooool! Sevilla 2, Racing de Santander 0. Rubén Vargas (Sevilla) remate con la derecha desde el centro del área a la escuadra izquierda. Asistencia de Jon Guridi con un centro al área tras un contraataque."
+        },
+        {
+          "minute": "14'",
+          "type": "goal",
+          "text": "¡Gooooool! Sevilla 1, Racing de Santander 0. Robbie Ure (Sevilla) remate con la izquierda desde muy cerca por bajo, junto al palo izquierdo tras un saque de esquina."
         }
       ],
+      "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-r-racing-club-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T08:35:38.289599Z"
+      "updated": "2026-12-19T14:39:04.461153Z"
     },
     "17:VAL:ESP": {
       "round": 17,
@@ -16358,7 +16378,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-valencia-cf-rcd-espanyol-de-barcelona-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T08:35:41.021482Z"
+      "updated": "2026-12-19T14:39:05.790696Z"
     }
   },
   "warnings": [],
