@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:39:05.790729Z",
+  "updated": "2026-12-19T18:50:15.306735Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -9422,7 +9422,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-madrid-10",
       "source": "LALIGA oficial",
-      "updated": "2026-12-18T15:32:13.102809Z"
+      "updated": "2026-12-19T18:50:15.306698Z"
     },
     "10:CEL:BET": {
       "round": 10,
@@ -16133,7 +16133,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-elche-cf-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T14:38:48.971378Z"
+      "updated": "2026-12-19T18:49:42.333280Z"
     },
     "17:ATH:BET": {
       "round": 17,
@@ -16158,7 +16158,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T14:38:50.914934Z"
+      "updated": "2026-12-19T18:49:45.554510Z"
     },
     "17:BAR:RSO": {
       "round": 17,
@@ -16183,7 +16183,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-sociedad-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T14:38:51.938113Z"
+      "updated": "2026-12-19T18:49:48.072940Z"
     },
     "17:CEL:ATM": {
       "round": 17,
@@ -16208,7 +16208,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-atletico-de-madrid-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T14:38:54.588390Z"
+      "updated": "2026-12-19T18:49:51.021492Z"
     },
     "17:DEP:RMA": {
       "round": 17,
@@ -16233,7 +16233,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-real-madrid-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T14:38:56.615286Z"
+      "updated": "2026-12-19T18:49:53.797670Z"
     },
     "17:GET:LEV": {
       "round": 17,
@@ -16258,32 +16258,82 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-getafe-cf-levante-ud-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T14:38:58.618054Z"
+      "updated": "2026-12-19T18:49:58.732572Z"
     },
     "17:OSA:VIL": {
       "round": 17,
       "home": "OSA",
       "away": "VIL",
-      "status": "notstarted",
+      "status": "unknown",
       "homeScore": null,
       "awayScore": null,
       "scorers": [],
-      "incidents": [],
-      "statistics": [
+      "incidents": [
         {
-          "name": "Faltas",
-          "home": "20",
-          "away": "169"
+          "minute": "45'",
+          "type": "yellow",
+          "text": "Jon Moncayola (Osasuna) ha visto tarjeta amarilla."
         },
         {
-          "name": "Tarjetas amarillas",
-          "home": "4",
-          "away": "1º"
+          "minute": "45'",
+          "type": "yellow",
+          "text": "Nicolas Pepe (Villarreal) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "45'",
+          "type": "red",
+          "text": "Enzo Boyomo (Osasuna) ha visto tarjeta roja."
+        },
+        {
+          "minute": "45'",
+          "type": "goal",
+          "text": "GOL ANULADO POR EL VAR: Jon Moncayola (Osasuna) ha marcado pero tras la revisión del VAR el gol no sube al marcador."
+        },
+        {
+          "minute": "45'",
+          "type": "yellow",
+          "text": "Aimar Oroz (Osasuna) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "35'",
+          "type": "goal",
+          "text": "¡Gooooool! Osasuna 1, Villarreal 3. Georges Mikautadze (Villarreal) remate con la derecha desde el centro del área por bajo, junto al palo izquierdo. Asistencia de Sergi Cardona."
+        },
+        {
+          "minute": "31'",
+          "type": "goal",
+          "text": "¡Gooooool! Osasuna 1, Villarreal 2. Georges Mikautadze (Villarreal) remate con la izquierda desde el centro del área al centro de la portería. Asistencia de Nicolas Pepe después de un pase en profundidad."
+        },
+        {
+          "minute": "30'",
+          "type": "yellow",
+          "text": "Logan Costa (Villarreal) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "20'",
+          "type": "yellow",
+          "text": "Santi Comesaña (Villarreal) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "18'",
+          "type": "yellow",
+          "text": "Ante Budimir (Osasuna) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "8'",
+          "type": "goal",
+          "text": "¡Gooooool! Osasuna 1, Villarreal 1. Carlos Romero (Villarreal) remate con la izquierda desde fuera del área por el lado derecho de la portería tras un saque de esquina."
+        },
+        {
+          "minute": "5'",
+          "type": "goal",
+          "text": "¡Gooooool! Osasuna 1, Villarreal 0. Aimar Oroz (Osasuna) remate con la derecha desde muy cerca por bajo, junto al palo izquierdo."
         }
       ],
+      "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-ca-osasuna-villarreal-cf-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T14:38:59.948082Z"
+      "updated": "2026-12-19T18:50:00.583079Z"
     },
     "17:RAY:MGA": {
       "round": 17,
@@ -16308,17 +16358,32 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-malaga-cf-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T14:39:02.671896Z"
+      "updated": "2026-12-19T18:50:05.891626Z"
     },
     "17:SEV:RAC": {
       "round": 17,
       "home": "SEV",
       "away": "RAC",
-      "status": "unknown",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 4,
+      "awayScore": 0,
       "scorers": [],
       "incidents": [
+        {
+          "minute": "90'",
+          "type": "goal",
+          "text": "¡Gooooool! Sevilla 4, Racing de Santander 0. Marc Scuri (Sevilla) remate con la izquierda desde el centro del área por el lado derecho de la portería. Asistencia de Giorgi Kochorashvili."
+        },
+        {
+          "minute": "83'",
+          "type": "goal",
+          "text": "¡Gooooool! Sevilla 3, Racing de Santander 0. Giorgi Kochorashvili (Sevilla) remate con la derecha desde el centro del área por bajo, junto al palo izquierdo. Asistencia de Chidera Ejuke."
+        },
+        {
+          "minute": "80'",
+          "type": "yellow",
+          "text": "Isaac Romero (Sevilla) ha visto tarjeta amarilla por juego peligroso."
+        },
         {
           "minute": "72'",
           "type": "yellow",
@@ -16350,42 +16415,169 @@
           "text": "¡Gooooool! Sevilla 1, Racing de Santander 0. Robbie Ure (Sevilla) remate con la izquierda desde muy cerca por bajo, junto al palo izquierdo tras un saque de esquina."
         }
       ],
-      "statistics": [],
+      "statistics": [
+        {
+          "name": "Posesión",
+          "home": "39.9%",
+          "away": "60.1%"
+        },
+        {
+          "name": "Remates",
+          "home": "23",
+          "away": "11"
+        },
+        {
+          "name": "Efectividad",
+          "home": "21.1%",
+          "away": "0.0%"
+        },
+        {
+          "name": "Faltas",
+          "home": "19",
+          "away": "7"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "2",
+          "away": "3"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "1",
+          "away": "0"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "6",
+          "away": "2"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
+        }
+      ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-r-racing-club-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T14:39:04.461153Z"
+      "updated": "2026-12-19T18:50:08.464473Z"
     },
     "17:VAL:ESP": {
       "round": 17,
       "home": "VAL",
       "away": "ESP",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 2,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Marcos Fernández (Espanyol) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "66'",
+          "type": "yellow",
+          "text": "Arnau Martínez (Valencia) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "51'",
+          "type": "yellow",
+          "text": "Javi Guerra (Valencia) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "47'",
+          "type": "yellow",
+          "text": "Vanja Drkusic (Espanyol) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "45'",
+          "type": "goal",
+          "text": "Gol en propia puerta de Copete, Valencia. Valencia 0, Espanyol 2."
+        },
+        {
+          "minute": "45'",
+          "type": "yellow",
+          "text": "Luis Rioja (Valencia) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "37'",
+          "type": "yellow",
+          "text": "Umar Sadiq (Valencia) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "32'",
+          "type": "yellow",
+          "text": "César Tárrega (Valencia) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "9'",
+          "type": "goal",
+          "text": "¡Gooooool! Valencia 0, Espanyol 1. Roberto Fernández (Espanyol) remate con la derecha desde el centro del área a la escuadra derecha. Asistencia de Bryan Zaragoza con un centro al área."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "50.8%",
+          "away": "49.2%"
+        },
+        {
+          "name": "Remates",
+          "home": "14",
+          "away": "13"
+        },
+        {
+          "name": "Efectividad",
+          "home": "0.0%",
+          "away": "22.2%"
+        },
+        {
           "name": "Faltas",
-          "home": "17",
-          "away": "176"
+          "home": "19",
+          "away": "10"
         },
         {
           "name": "Tarjetas amarillas",
           "home": "5",
-          "away": "1º"
+          "away": "2"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "2",
+          "away": "6"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "7",
+          "away": "7"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-valencia-cf-rcd-espanyol-de-barcelona-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T14:39:05.790696Z"
+      "updated": "2026-12-19T18:50:11.473614Z"
     }
   },
   "warnings": [],
   "meta": {
     "roundLimit": 17,
-    "checkedThisRun": 10,
-    "updatedThisRun": 10,
+    "checkedThisRun": 11,
+    "updatedThisRun": 11,
     "maxPerRun": 18
   }
 }
