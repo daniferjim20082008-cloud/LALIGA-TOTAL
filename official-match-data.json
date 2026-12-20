@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:00:48.253462Z",
+  "updated": "2026-12-20T16:06:39.132180Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -16133,7 +16133,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-elche-cf-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T11:00:28.738203Z"
+      "updated": "2026-12-20T16:06:19.962540Z"
     },
     "17:ATH:BET": {
       "round": 17,
@@ -16158,7 +16158,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T11:00:31.937861Z"
+      "updated": "2026-12-20T16:06:23.154597Z"
     },
     "17:BAR:RSO": {
       "round": 17,
@@ -16255,26 +16255,31 @@
       "round": 17,
       "home": "CEL",
       "away": "ATM",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "inprogress",
+      "homeScore": 0,
+      "awayScore": 1,
       "scorers": [],
-      "incidents": [],
-      "statistics": [
+      "incidents": [
         {
-          "name": "Faltas",
-          "home": "22",
-          "away": "205"
+          "minute": "45'",
+          "type": "goal",
+          "text": "¡Gooooool! Celta de Vigo 0, Atlético de Madrid 1. Marcos Llorente (Atlético de Madrid) remate con la derecha desde fuera del área por bajo, junto al palo izquierdo. Asistencia de Cristian Romero."
         },
         {
-          "name": "Tarjetas amarillas",
-          "home": "5",
-          "away": "1º"
+          "minute": "42'",
+          "type": "yellow",
+          "text": "Ilaix Moriba (Celta de Vigo) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "33'",
+          "type": "yellow",
+          "text": "Hugo Burcio (Celta de Vigo) ha visto tarjeta amarilla por juego peligroso."
         }
       ],
+      "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-atletico-de-madrid-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T11:00:33.674856Z"
+      "updated": "2026-12-20T16:06:27.370477Z"
     },
     "17:DEP:RMA": {
       "round": 17,
@@ -16299,7 +16304,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-real-madrid-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T11:00:43.141122Z"
+      "updated": "2026-12-20T16:06:29.192579Z"
     },
     "17:GET:LEV": {
       "round": 17,
@@ -16324,7 +16329,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-getafe-cf-levante-ud-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T11:00:46.240086Z"
+      "updated": "2026-12-20T16:06:35.149267Z"
     },
     "17:OSA:VIL": {
       "round": 17,
@@ -16461,26 +16466,112 @@
       "round": 17,
       "home": "RAY",
       "away": "MGA",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 2,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Pathé Ciss (Rayo Vallecano) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "82'",
+          "type": "goal",
+          "text": "¡Gooooool! Rayo Vallecano 3, Málaga CF 2. Adrián Niño (Málaga CF) remate con la izquierda desde el centro del área por el lado derecho de la portería."
+        },
+        {
+          "minute": "52'",
+          "type": "goal",
+          "text": "¡Gooooool! Rayo Vallecano 3, Málaga CF 1. Jorge de Frutos (Rayo Vallecano) remate con la derecha a quemarropa desde el lado derecho a la escuadra derecha. Asistencia de Isi Palazón tras un contraataque."
+        },
+        {
+          "minute": "50'",
+          "type": "goal",
+          "text": "¡Gooooool! Rayo Vallecano 2, Málaga CF 1. Adrià Pedrosa (Rayo Vallecano) remate con la izquierda desde el centro del área por bajo, junto al palo izquierdo."
+        },
+        {
+          "minute": "38'",
+          "type": "yellow",
+          "text": "Rafa Rodríguez (Málaga CF) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "32'",
+          "type": "yellow",
+          "text": "Mujaid Sadick (Rayo Vallecano) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "29'",
+          "type": "yellow",
+          "text": "Andrei Ratiu (Rayo Vallecano) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "25'",
+          "type": "yellow",
+          "text": "Óscar González (Málaga CF) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "23'",
+          "type": "goal",
+          "text": "Gol en propia puerta de Alfonso Herrero, Málaga CF. Rayo Vallecano 1, Málaga CF 1."
+        },
+        {
+          "minute": "3'",
+          "type": "goal",
+          "text": "¡Gooooool! Rayo Vallecano 0, Málaga CF 1. Adrián Niño (Málaga CF) remate con la derecha desde el centro del área a la escuadra derecha. Asistencia de Joaquín Muñoz con un centro al área."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "48.5%",
+          "away": "51.5%"
+        },
+        {
+          "name": "Remates",
+          "home": "17",
+          "away": "17"
+        },
+        {
+          "name": "Efectividad",
+          "home": "18.8%",
+          "away": "18.2%"
+        },
+        {
           "name": "Faltas",
-          "home": "40",
-          "away": "194"
+          "home": "6",
+          "away": "7"
         },
         {
           "name": "Tarjetas amarillas",
+          "home": "3",
+          "away": "2"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
           "home": "5",
-          "away": "1º"
+          "away": "0"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "12",
+          "away": "7"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-malaga-cf-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T11:00:48.253431Z"
+      "updated": "2026-12-20T16:06:39.132145Z"
     },
     "17:SEV:RAC": {
       "round": 17,
