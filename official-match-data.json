@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:00:37.693973Z",
+  "updated": "2026-12-20T23:18:04.059665Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -16114,26 +16114,97 @@
       "round": 17,
       "home": "ALA",
       "away": "ELC",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 0,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Ezequiel Ponce (Elche) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "71'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo Alavés 2, Elche 0. Lucas Boyé (Deportivo Alavés) remate de cabeza desde muy cerca por el lado derecho de la portería. Asistencia de Ángel Pérez tras botar una falta."
+        },
+        {
+          "minute": "69'",
+          "type": "yellow",
+          "text": "Abde Rebbach (Deportivo Alavés) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "66'",
+          "type": "yellow",
+          "text": "Toni Martínez (Deportivo Alavés) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "66'",
+          "type": "yellow",
+          "text": "Nahuel Tenaglia (Deportivo Alavés) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "59'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo Alavés 1, Elche 0. Toni Martínez (Deportivo Alavés) remate con la derecha desde muy cerca por el lado derecho de la portería. Asistencia de Abde Rebbach."
+        },
+        {
+          "minute": "44'",
+          "type": "yellow",
+          "text": "Ángel Pérez (Deportivo Alavés) ha visto tarjeta amarilla por juego peligroso."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "41.6%",
+          "away": "58.4%"
+        },
+        {
+          "name": "Remates",
+          "home": "18",
+          "away": "7"
+        },
+        {
+          "name": "Efectividad",
+          "home": "14.3%",
+          "away": "0.0%"
+        },
+        {
           "name": "Faltas",
-          "home": "26",
-          "away": "199"
+          "home": "17",
+          "away": "13"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "5",
-          "away": "1º"
+          "home": "4",
+          "away": "1"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "4",
+          "away": "0"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "6",
+          "away": "1"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-elche-cf-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T16:06:19.962540Z"
+      "updated": "2026-12-20T23:17:41.279417Z"
     },
     "17:ATH:BET": {
       "round": 17,
@@ -16158,7 +16229,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T16:06:23.154597Z"
+      "updated": "2026-12-20T23:17:45.663594Z"
     },
     "17:BAR:RSO": {
       "round": 17,
@@ -16255,11 +16326,31 @@
       "round": 17,
       "home": "CEL",
       "away": "ATM",
-      "status": "inprogress",
+      "status": "finished",
       "homeScore": 0,
-      "awayScore": 1,
+      "awayScore": 2,
       "scorers": [],
       "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Johnny Cardoso (Atlético de Madrid) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "84'",
+          "type": "goal",
+          "text": "¡Gooooool! Celta de Vigo 0, Atlético de Madrid 2. Dávid Hancko (Atlético de Madrid) remate con la izquierda desde el centro del área por bajo, junto al palo izquierdo. Asistencia de Jonathan David tras un saque de esquina."
+        },
+        {
+          "minute": "73'",
+          "type": "yellow",
+          "text": "Dávid Hancko (Atlético de Madrid) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "71'",
+          "type": "yellow",
+          "text": "Cristian Romero (Atlético de Madrid) ha visto tarjeta amarilla por juego peligroso."
+        },
         {
           "minute": "45'",
           "type": "goal",
@@ -16276,60 +16367,263 @@
           "text": "Hugo Burcio (Celta de Vigo) ha visto tarjeta amarilla por juego peligroso."
         }
       ],
-      "statistics": [],
+      "statistics": [
+        {
+          "name": "Posesión",
+          "home": "41.5%",
+          "away": "58.5%"
+        },
+        {
+          "name": "Remates",
+          "home": "13",
+          "away": "17"
+        },
+        {
+          "name": "Efectividad",
+          "home": "0.0%",
+          "away": "16.7%"
+        },
+        {
+          "name": "Faltas",
+          "home": "19",
+          "away": "9"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "2",
+          "away": "3"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "2",
+          "away": "0"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "6",
+          "away": "8"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
+        }
+      ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-atletico-de-madrid-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T16:06:27.370477Z"
+      "updated": "2026-12-20T23:17:52.252337Z"
     },
     "17:DEP:RMA": {
       "round": 17,
       "home": "DEP",
       "away": "RMA",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 3,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "89'",
+          "type": "yellow",
+          "text": "Adrià Altimira (Deportivo de A Coruña) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "87'",
+          "type": "yellow",
+          "text": "Marc Casadó (Deportivo de A Coruña) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "87'",
+          "type": "yellow",
+          "text": "Kylian Mbappé (Real Madrid) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "84'",
+          "type": "yellow",
+          "text": "Miguel Loureiro (Deportivo de A Coruña) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "78'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo de A Coruña 0, Real Madrid 3. Jude Bellingham (Real Madrid) remate con la derecha desde el centro del área por bajo, junto al palo izquierdo. Asistencia de Kylian Mbappé."
+        },
+        {
+          "minute": "65'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo de A Coruña 0, Real Madrid 2. Kylian Mbappé (Real Madrid) remate con la derecha desde el centro del área por bajo, junto al palo izquierdo. Asistencia de Arda Güler."
+        },
+        {
+          "minute": "20'",
+          "type": "goal",
+          "text": "¡Gooooool! Deportivo de A Coruña 0, Real Madrid 1. Kylian Mbappé (Real Madrid) convirtió el penalti remate con la derecha a la escuadra derecha."
+        },
+        {
+          "minute": "13'",
+          "type": "yellow",
+          "text": "Eduardo Camavinga (Real Madrid) ha visto tarjeta amarilla por juego peligroso."
+        }
+      ],
       "statistics": [
         {
-          "name": "Faltas",
+          "name": "Posesión",
+          "home": "44.4%",
+          "away": "55.6%"
+        },
+        {
+          "name": "Remates",
           "home": "14",
-          "away": "193"
+          "away": "14"
+        },
+        {
+          "name": "Efectividad",
+          "home": "0.0%",
+          "away": "27.3%"
+        },
+        {
+          "name": "Faltas",
+          "home": "17",
+          "away": "10"
         },
         {
           "name": "Tarjetas amarillas",
+          "home": "3",
+          "away": "2"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "1",
+          "away": "2"
+        },
+        {
+          "name": "Córners lanzados",
           "home": "4",
-          "away": "1º"
+          "away": "6"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "1 (1)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-real-madrid-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T16:06:29.192579Z"
+      "updated": "2026-12-20T23:18:00.164018Z"
     },
     "17:GET:LEV": {
       "round": 17,
       "home": "GET",
       "away": "LEV",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 0,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Ramón Terrats (Getafe) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Yanis Musuayi (Levante UD) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Nacho Pérez (Levante UD) segunda tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "90'",
+          "type": "goal",
+          "text": "¡Gooooool! Getafe 1, Levante UD 0. Enes Ünal (Getafe) convirtió el penalti remate con la derecha por el lado derecho de la portería."
+        },
+        {
+          "minute": "59'",
+          "type": "yellow",
+          "text": "Iván Romero (Levante UD) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "58'",
+          "type": "yellow",
+          "text": "Andrés García (Getafe) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "43'",
+          "type": "yellow",
+          "text": "Nacho Pérez (Levante UD) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "26'",
+          "type": "yellow",
+          "text": "Dani Carvajal (Getafe) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "2'",
+          "type": "yellow",
+          "text": "Johan Mojica (Getafe) ha visto tarjeta amarilla por juego peligroso."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "47.8%",
+          "away": "52.2%"
+        },
+        {
+          "name": "Remates",
+          "home": "16",
+          "away": "5"
+        },
+        {
+          "name": "Efectividad",
+          "home": "10.0%",
+          "away": "0.0%"
+        },
+        {
           "name": "Faltas",
-          "home": "30",
-          "away": "192"
+          "home": "15",
+          "away": "13"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "5",
-          "away": "1º"
+          "home": "4",
+          "away": "2"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "0",
+          "away": "1"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "2",
+          "away": "3"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "4",
+          "away": "2"
+        },
+        {
+          "name": "Penaltis",
+          "home": "1 (1)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-getafe-cf-levante-ud-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T16:06:35.149267Z"
+      "updated": "2026-12-20T23:18:04.059630Z"
     },
     "17:OSA:VIL": {
       "round": 17,
@@ -16789,8 +17083,8 @@
   "warnings": [],
   "meta": {
     "roundLimit": 17,
-    "checkedThisRun": 1,
-    "updatedThisRun": 1,
+    "checkedThisRun": 5,
+    "updatedThisRun": 5,
     "maxPerRun": 18
   }
 }
