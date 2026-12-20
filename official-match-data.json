@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:48:45.136631Z",
+  "updated": "2026-12-20T00:20:36.007321Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -1660,7 +1660,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-madrid-7",
       "source": "LALIGA oficial",
-      "updated": "2026-12-18T23:40:59.828933Z"
+      "updated": "2026-12-20T00:20:36.007286Z"
     },
     "7:DEP:BET": {
       "round": 7,
@@ -16133,7 +16133,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-elche-cf-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T18:49:42.333280Z"
+      "updated": "2026-12-20T00:20:13.252467Z"
     },
     "17:ATH:BET": {
       "round": 17,
@@ -16158,32 +16158,98 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T18:49:45.554510Z"
+      "updated": "2026-12-20T00:20:15.936741Z"
     },
     "17:BAR:RSO": {
       "round": 17,
       "home": "BAR",
       "away": "RSO",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 0,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "67'",
+          "type": "yellow",
+          "text": "Jon Martín (Real Sociedad) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "51'",
+          "type": "goal",
+          "text": "¡Gooooool! Barcelona 3, Real Sociedad 0. João Cancelo (Barcelona) remate con la derecha desde fuera del área a la escuadra derecha. Asistencia de Raphinha."
+        },
+        {
+          "minute": "38'",
+          "type": "red",
+          "text": "Gerard Martín (Barcelona) ha visto tarjeta roja."
+        },
+        {
+          "minute": "37'",
+          "type": "red",
+          "text": "Decisión del VAR: Se revoca la Tarjeta Roja Gerard Martín (Barcelona)."
+        },
+        {
+          "minute": "5'",
+          "type": "goal",
+          "text": "¡Gooooool! Barcelona 2, Real Sociedad 0. Raphinha (Barcelona) marca de libre directo, remate con la izquierda por bajo, junto al palo izquierdo."
+        },
+        {
+          "minute": "1'",
+          "type": "goal",
+          "text": "¡Gooooool! Barcelona 1, Real Sociedad 0. Raphinha (Barcelona) remate con la izquierda desde muy cerca al centro de la portería. Asistencia de Rodri."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "61.3%",
+          "away": "38.7%"
+        },
+        {
+          "name": "Remates",
+          "home": "20",
+          "away": "11"
+        },
+        {
+          "name": "Efectividad",
+          "home": "20.0%",
+          "away": "0.0%"
+        },
+        {
           "name": "Faltas",
-          "home": "34",
-          "away": "192"
+          "home": "8",
+          "away": "12"
         },
         {
           "name": "Tarjetas amarillas",
-          "home": "5",
-          "away": "1º"
+          "home": "0",
+          "away": "1"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "1",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "0",
+          "away": "5"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "6",
+          "away": "4"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-sociedad-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T18:49:48.072940Z"
+      "updated": "2026-12-20T00:20:19.077288Z"
     },
     "17:CEL:ATM": {
       "round": 17,
@@ -16208,7 +16274,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-atletico-de-madrid-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T18:49:51.021492Z"
+      "updated": "2026-12-20T00:20:23.114709Z"
     },
     "17:DEP:RMA": {
       "round": 17,
@@ -16233,7 +16299,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-real-madrid-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T18:49:53.797670Z"
+      "updated": "2026-12-20T00:20:25.388177Z"
     },
     "17:GET:LEV": {
       "round": 17,
@@ -16258,17 +16324,27 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-getafe-cf-levante-ud-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T18:49:58.732572Z"
+      "updated": "2026-12-20T00:20:27.275050Z"
     },
     "17:OSA:VIL": {
       "round": 17,
       "home": "OSA",
       "away": "VIL",
-      "status": "unknown",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 3,
       "scorers": [],
       "incidents": [
+        {
+          "minute": "69'",
+          "type": "yellow",
+          "text": "Diego Rico (Osasuna) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "69'",
+          "type": "yellow",
+          "text": "Alex Freeman (Villarreal) ha visto tarjeta amarilla."
+        },
         {
           "minute": "45'",
           "type": "yellow",
@@ -16330,10 +16406,56 @@
           "text": "¡Gooooool! Osasuna 1, Villarreal 0. Aimar Oroz (Osasuna) remate con la derecha desde muy cerca por bajo, junto al palo izquierdo."
         }
       ],
-      "statistics": [],
+      "statistics": [
+        {
+          "name": "Posesión",
+          "home": "35.3%",
+          "away": "64.7%"
+        },
+        {
+          "name": "Remates",
+          "home": "15",
+          "away": "15"
+        },
+        {
+          "name": "Efectividad",
+          "home": "7.7%",
+          "away": "20.0%"
+        },
+        {
+          "name": "Faltas",
+          "home": "11",
+          "away": "17"
+        },
+        {
+          "name": "Tarjetas amarillas",
+          "home": "4",
+          "away": "4"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "1",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
+          "home": "0",
+          "away": "2"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "3",
+          "away": "5"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
+        }
+      ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-ca-osasuna-villarreal-cf-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T18:50:00.583079Z"
+      "updated": "2026-12-20T00:20:29.844388Z"
     },
     "17:RAY:MGA": {
       "round": 17,
@@ -16358,7 +16480,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-malaga-cf-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-19T18:50:05.891626Z"
+      "updated": "2026-12-20T00:20:32.315672Z"
     },
     "17:SEV:RAC": {
       "round": 17,
@@ -16576,8 +16698,8 @@
   "warnings": [],
   "meta": {
     "roundLimit": 17,
-    "checkedThisRun": 0,
-    "updatedThisRun": 0,
+    "checkedThisRun": 9,
+    "updatedThisRun": 9,
     "maxPerRun": 18
   }
 }
