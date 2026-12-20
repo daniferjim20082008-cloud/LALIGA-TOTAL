@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:20:36.007321Z",
+  "updated": "2026-12-20T05:27:39.167188Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -16133,7 +16133,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-elche-cf-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T00:20:13.252467Z"
+      "updated": "2026-12-20T05:27:28.132108Z"
     },
     "17:ATH:BET": {
       "round": 17,
@@ -16158,7 +16158,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T00:20:15.936741Z"
+      "updated": "2026-12-20T05:27:30.715290Z"
     },
     "17:BAR:RSO": {
       "round": 17,
@@ -16274,7 +16274,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-atletico-de-madrid-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T00:20:23.114709Z"
+      "updated": "2026-12-20T05:27:33.137162Z"
     },
     "17:DEP:RMA": {
       "round": 17,
@@ -16299,7 +16299,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-real-madrid-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T00:20:25.388177Z"
+      "updated": "2026-12-20T05:27:34.649313Z"
     },
     "17:GET:LEV": {
       "round": 17,
@@ -16324,7 +16324,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-getafe-cf-levante-ud-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T00:20:27.275050Z"
+      "updated": "2026-12-20T05:27:37.045425Z"
     },
     "17:OSA:VIL": {
       "round": 17,
@@ -16480,7 +16480,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-malaga-cf-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T00:20:32.315672Z"
+      "updated": "2026-12-20T05:27:39.167154Z"
     },
     "17:SEV:RAC": {
       "round": 17,
@@ -16698,8 +16698,8 @@
   "warnings": [],
   "meta": {
     "roundLimit": 17,
-    "checkedThisRun": 9,
-    "updatedThisRun": 9,
+    "checkedThisRun": 6,
+    "updatedThisRun": 6,
     "maxPerRun": 18
   }
 }
