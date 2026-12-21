@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T09:21:20.896481Z",
+  "updated": "2026-12-21T19:17:18.529889Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -1660,7 +1660,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-madrid-7",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T00:20:36.007286Z"
+      "updated": "2026-12-21T19:17:18.529854Z"
     },
     "7:DEP:BET": {
       "round": 7,
@@ -16229,7 +16229,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T23:17:45.663594Z"
+      "updated": "2026-12-21T19:17:10.972779Z"
     },
     "17:BAR:RSO": {
       "round": 17,
@@ -17080,14 +17080,11 @@
       "updated": "2026-12-19T18:50:11.473614Z"
     }
   },
-  "warnings": [
-    "17:ATH:BET: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17: The read operation timed out",
-    "7:ATM:RMA: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-madrid-7: The read operation timed out"
-  ],
+  "warnings": [],
   "meta": {
     "roundLimit": 17,
     "checkedThisRun": 2,
-    "updatedThisRun": 0,
+    "updatedThisRun": 2,
     "maxPerRun": 18
   }
 }
