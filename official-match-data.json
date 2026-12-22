@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T19:17:18.529889Z",
+  "updated": "2026-12-22T01:42:04.776404Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -9422,7 +9422,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-madrid-10",
       "source": "LALIGA oficial",
-      "updated": "2026-12-20T20:00:37.693934Z"
+      "updated": "2026-12-22T01:42:04.776370Z"
     },
     "10:CEL:BET": {
       "round": 10,
@@ -16210,26 +16210,107 @@
       "round": 17,
       "home": "ATH",
       "away": "BET",
-      "status": "notstarted",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "finished",
+      "homeScore": 2,
+      "awayScore": 1,
       "scorers": [],
-      "incidents": [],
+      "incidents": [
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Nelson Deossa (Real Betis) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "90'",
+          "type": "yellow",
+          "text": "Natan (Real Betis) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "66'",
+          "type": "goal",
+          "text": "¡Gooooool! Athletic Club 2, Real Betis 1. Nico Williams (Athletic Club) marca de libre directo, remate con la derecha al centro de la portería."
+        },
+        {
+          "minute": "51'",
+          "type": "yellow",
+          "text": "Junior Firpo (Real Betis) ha visto tarjeta amarilla por juego peligroso."
+        },
+        {
+          "minute": "49'",
+          "type": "goal",
+          "text": "¡Gooooool! Athletic Club 1, Real Betis 1. Robert Navarro (Athletic Club) remate con la izquierda escorado desde la izquierda a la escuadra izquierda. Asistencia de Oihan Sancet."
+        },
+        {
+          "minute": "45'",
+          "type": "yellow",
+          "text": "Aymeric Laporte (Athletic Club) ha visto tarjeta amarilla."
+        },
+        {
+          "minute": "44'",
+          "type": "red",
+          "text": "Iñaki Williams (Athletic Club) ha visto tarjeta roja."
+        },
+        {
+          "minute": "44'",
+          "type": "red",
+          "text": "Decisión del VAR: Se revoca la Tarjeta Roja Iñaki Williams (Athletic Club)."
+        },
+        {
+          "minute": "10'",
+          "type": "goal",
+          "text": "¡Gooooool! Athletic Club 0, Real Betis 1. Nelson Deossa (Real Betis) remate con la derecha desde el centro del área al centro de la portería. Asistencia de Aitor Ruibal tras un contraataque."
+        }
+      ],
       "statistics": [
         {
+          "name": "Posesión",
+          "home": "48.4%",
+          "away": "51.6%"
+        },
+        {
+          "name": "Remates",
+          "home": "18",
+          "away": "11"
+        },
+        {
+          "name": "Efectividad",
+          "home": "20.0%",
+          "away": "11.1%"
+        },
+        {
           "name": "Faltas",
-          "home": "23",
-          "away": "187"
+          "home": "7",
+          "away": "7"
         },
         {
           "name": "Tarjetas amarillas",
+          "home": "1",
+          "away": "3"
+        },
+        {
+          "name": "Tarjetas rojas",
+          "home": "1",
+          "away": "0"
+        },
+        {
+          "name": "Fueras de juego",
           "home": "3",
-          "away": "1º"
+          "away": "4"
+        },
+        {
+          "name": "Córners lanzados",
+          "home": "5",
+          "away": "3"
+        },
+        {
+          "name": "Penaltis",
+          "home": "0 (0)",
+          "away": "0 (0)"
         }
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17",
       "source": "LALIGA oficial",
-      "updated": "2026-12-21T19:17:10.972779Z"
+      "updated": "2026-12-22T01:42:01.789672Z"
     },
     "17:BAR:RSO": {
       "round": 17,
