@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:20:33.446366Z",
+  "updated": "2026-12-23T07:32:28.109796Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -17161,10 +17161,12 @@
       "updated": "2026-12-19T18:50:11.473614Z"
     }
   },
-  "warnings": [],
+  "warnings": [
+    "10:BAR:RMA: https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-madrid-10: The read operation timed out"
+  ],
   "meta": {
     "roundLimit": 17,
-    "checkedThisRun": 0,
+    "checkedThisRun": 1,
     "updatedThisRun": 0,
     "maxPerRun": 18
   }
