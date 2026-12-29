@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:06:25.283820Z",
+  "updated": "2026-12-29T10:52:26.661871Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -9422,7 +9422,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-madrid-10",
       "source": "LALIGA oficial",
-      "updated": "2026-12-28T09:44:27.473212Z"
+      "updated": "2026-12-29T10:52:26.661837Z"
     },
     "10:CEL:BET": {
       "round": 10,
@@ -17164,8 +17164,8 @@
   "warnings": [],
   "meta": {
     "roundLimit": 17,
-    "checkedThisRun": 0,
-    "updatedThisRun": 0,
+    "checkedThisRun": 1,
+    "updatedThisRun": 1,
     "maxPerRun": 18
   }
 }
