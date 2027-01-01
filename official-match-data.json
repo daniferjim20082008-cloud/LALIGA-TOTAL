@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:08:18.469066Z",
+  "updated": "2027-01-01T09:43:07.011493Z",
   "source": "LALIGA oficial",
   "matches": {
     "8:ALA:ATM": {
@@ -1660,7 +1660,7 @@
       "statistics": [],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-madrid-7",
       "source": "LALIGA oficial",
-      "updated": "2026-12-31T07:36:40.436877Z"
+      "updated": "2027-01-01T09:43:07.011458Z"
     },
     "7:DEP:BET": {
       "round": 7,
@@ -17183,7 +17183,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-betis-deportivo-alaves-18",
       "source": "LALIGA oficial",
-      "updated": "2027-01-01T02:07:59.689781Z"
+      "updated": "2027-01-01T09:42:43.532697Z"
     },
     "18:CEL:DEP": {
       "round": 18,
@@ -17208,7 +17208,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-rc-deportivo-18",
       "source": "LALIGA oficial",
-      "updated": "2027-01-01T02:08:02.591109Z"
+      "updated": "2027-01-01T09:42:45.547860Z"
     },
     "18:ESP:BAR": {
       "round": 18,
@@ -17233,7 +17233,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-fc-barcelona-18",
       "source": "LALIGA oficial",
-      "updated": "2027-01-01T02:08:03.724468Z"
+      "updated": "2027-01-01T09:42:46.558238Z"
     },
     "18:LEV:VAL": {
       "round": 18,
@@ -17258,7 +17258,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-levante-ud-valencia-cf-18",
       "source": "LALIGA oficial",
-      "updated": "2027-01-01T02:08:04.899192Z"
+      "updated": "2027-01-01T09:42:48.043235Z"
     },
     "18:MGA:ELC": {
       "round": 18,
@@ -17283,7 +17283,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-malaga-cf-elche-cf-18",
       "source": "LALIGA oficial",
-      "updated": "2027-01-01T02:08:07.545413Z"
+      "updated": "2027-01-01T09:42:49.791748Z"
     },
     "18:RAC:ATH": {
       "round": 18,
@@ -17308,7 +17308,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-r-racing-club-athletic-club-18",
       "source": "LALIGA oficial",
-      "updated": "2027-01-01T02:08:09.809555Z"
+      "updated": "2027-01-01T09:42:52.523052Z"
     },
     "18:RAY:ATM": {
       "round": 18,
@@ -17333,7 +17333,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-atletico-de-madrid-18",
       "source": "LALIGA oficial",
-      "updated": "2027-01-01T02:08:12.325843Z"
+      "updated": "2027-01-01T09:42:54.070411Z"
     },
     "18:RMA:GET": {
       "round": 18,
@@ -17358,7 +17358,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-getafe-cf-18",
       "source": "LALIGA oficial",
-      "updated": "2027-01-01T02:08:14.670783Z"
+      "updated": "2027-01-01T09:42:57.087633Z"
     },
     "18:RSO:OSA": {
       "round": 18,
@@ -17383,7 +17383,7 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-ca-osasuna-18",
       "source": "LALIGA oficial",
-      "updated": "2027-01-01T02:08:16.071814Z"
+      "updated": "2027-01-01T09:42:58.298820Z"
     },
     "18:VIL:SEV": {
       "round": 18,
@@ -17408,14 +17408,14 @@
       ],
       "url": "https://www.laliga.com/es-ES/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-sevilla-fc-18",
       "source": "LALIGA oficial",
-      "updated": "2027-01-01T02:08:18.469038Z"
+      "updated": "2027-01-01T09:43:00.679261Z"
     }
   },
   "warnings": [],
   "meta": {
     "roundLimit": 18,
-    "checkedThisRun": 10,
-    "updatedThisRun": 10,
+    "checkedThisRun": 11,
+    "updatedThisRun": 11,
     "maxPerRun": 18
   }
 }
